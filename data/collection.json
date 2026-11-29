@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 369,
-  "updatedAt": "2026-11-29T07:58:41.560Z",
+  "totalPulls": 370,
+  "updatedAt": "2026-11-29T16:53:27.568Z",
   "lastPull": {
-    "id": 786,
-    "name": "tapu-lele",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/786.png",
+    "id": 534,
+    "name": "conkeldurr",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/534.png",
     "types": [
-      "psychic",
-      "fairy"
+      "fighting"
     ],
-    "totalStats": 570,
+    "totalStats": 505,
     "grade": "SR",
-    "pulledAt": "2026-11-29T07:58:41.560Z"
+    "pulledAt": "2026-11-29T16:53:27.568Z"
   },
   "pulls": [
+    {
+      "id": 534,
+      "name": "conkeldurr",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/534.png",
+      "types": [
+        "fighting"
+      ],
+      "totalStats": 505,
+      "grade": "SR",
+      "pulledAt": "2026-11-29T16:53:27.568Z"
+    },
     {
       "id": 786,
       "name": "tapu-lele",
@@ -118,18 +128,6 @@
       "totalStats": 495,
       "grade": "R",
       "pulledAt": "2026-11-26T20:03:31.450Z"
-    },
-    {
-      "id": 866,
-      "name": "mr-rime",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/866.png",
-      "types": [
-        "ice",
-        "psychic"
-      ],
-      "totalStats": 520,
-      "grade": "SR",
-      "pulledAt": "2026-11-26T10:53:22.055Z"
     }
   ],
   "pokemon": {
@@ -2767,6 +2765,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-05T22:00:03.230Z",
       "lastPulledAt": "2026-10-05T22:00:03.230Z"
+    },
+    "534": {
+      "id": 534,
+      "name": "conkeldurr",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/534.png",
+      "types": [
+        "fighting"
+      ],
+      "totalStats": 505,
+      "grade": "SR",
+      "pulledAt": "2026-11-29T16:53:27.568Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-11-29T16:53:27.568Z",
+      "lastPulledAt": "2026-11-29T16:53:27.568Z"
     },
     "542": {
       "id": 542,
