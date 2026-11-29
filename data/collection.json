@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 368,
-  "updatedAt": "2026-11-29T00:39:15.897Z",
+  "totalPulls": 369,
+  "updatedAt": "2026-11-29T07:58:41.560Z",
   "lastPull": {
-    "id": 974,
-    "name": "cetoddle",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/974.png",
+    "id": 786,
+    "name": "tapu-lele",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/786.png",
     "types": [
-      "ice"
+      "psychic",
+      "fairy"
     ],
-    "totalStats": 334,
-    "grade": "N",
-    "pulledAt": "2026-11-29T00:39:15.897Z"
+    "totalStats": 570,
+    "grade": "SR",
+    "pulledAt": "2026-11-29T07:58:41.560Z"
   },
   "pulls": [
+    {
+      "id": 786,
+      "name": "tapu-lele",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/786.png",
+      "types": [
+        "psychic",
+        "fairy"
+      ],
+      "totalStats": 570,
+      "grade": "SR",
+      "pulledAt": "2026-11-29T07:58:41.560Z"
+    },
     {
       "id": 974,
       "name": "cetoddle",
@@ -117,18 +130,6 @@
       "totalStats": 520,
       "grade": "SR",
       "pulledAt": "2026-11-26T10:53:22.055Z"
-    },
-    {
-      "id": 225,
-      "name": "delibird",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/225.png",
-      "types": [
-        "ice",
-        "flying"
-      ],
-      "totalStats": 330,
-      "grade": "N",
-      "pulledAt": "2026-11-26T02:07:25.520Z"
     }
   ],
   "pokemon": {
@@ -3820,6 +3821,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-15T22:14:26.543Z",
       "lastPulledAt": "2026-10-15T22:14:26.543Z"
+    },
+    "786": {
+      "id": 786,
+      "name": "tapu-lele",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/786.png",
+      "types": [
+        "psychic",
+        "fairy"
+      ],
+      "totalStats": 570,
+      "grade": "SR",
+      "pulledAt": "2026-11-29T07:58:41.560Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-11-29T07:58:41.560Z",
+      "lastPulledAt": "2026-11-29T07:58:41.560Z"
     },
     "789": {
       "id": 789,
