@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 373,
-  "updatedAt": "2026-11-30T15:47:41.818Z",
+  "totalPulls": 374,
+  "updatedAt": "2026-12-01T06:14:53.861Z",
   "lastPull": {
-    "id": 201,
-    "name": "unown",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/201.png",
+    "id": 397,
+    "name": "staravia",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/397.png",
     "types": [
-      "psychic"
+      "normal",
+      "flying"
     ],
-    "totalStats": 336,
+    "totalStats": 340,
     "grade": "N",
-    "pulledAt": "2026-11-30T15:47:41.818Z"
+    "pulledAt": "2026-12-01T06:14:53.861Z"
   },
   "pulls": [
+    {
+      "id": 397,
+      "name": "staravia",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/397.png",
+      "types": [
+        "normal",
+        "flying"
+      ],
+      "totalStats": 340,
+      "grade": "N",
+      "pulledAt": "2026-12-01T06:14:53.861Z"
+    },
     {
       "id": 201,
       "name": "unown",
@@ -114,18 +127,6 @@
       "totalStats": 487,
       "grade": "R",
       "pulledAt": "2026-11-28T02:51:37.928Z"
-    },
-    {
-      "id": 1003,
-      "name": "ting-lu",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1003.png",
-      "types": [
-        "dark",
-        "ground"
-      ],
-      "totalStats": 570,
-      "grade": "SR",
-      "pulledAt": "2026-11-27T20:19:57.406Z"
     }
   ],
   "pokemon": {
@@ -2184,10 +2185,10 @@
       "totalStats": 340,
       "grade": "N",
       "pulledAt": "2026-09-30T20:43:58.320Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-30T20:43:58.320Z",
-      "lastPulledAt": "2026-09-30T20:43:58.320Z"
+      "lastPulledAt": "2026-12-01T06:14:53.861Z"
     },
     "403": {
       "id": 403,
