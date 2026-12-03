@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 375,
-  "updatedAt": "2026-12-02T03:06:41.996Z",
+  "totalPulls": 376,
+  "updatedAt": "2026-12-03T02:13:03.889Z",
   "lastPull": {
-    "id": 218,
-    "name": "slugma",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/218.png",
+    "id": 115,
+    "name": "kangaskhan",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/115.png",
     "types": [
-      "fire"
+      "normal"
     ],
-    "totalStats": 250,
-    "grade": "N",
-    "pulledAt": "2026-12-02T03:06:41.996Z"
+    "totalStats": 490,
+    "grade": "R",
+    "pulledAt": "2026-12-03T02:13:03.889Z"
   },
   "pulls": [
+    {
+      "id": 115,
+      "name": "kangaskhan",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/115.png",
+      "types": [
+        "normal"
+      ],
+      "totalStats": 490,
+      "grade": "R",
+      "pulledAt": "2026-12-03T02:13:03.889Z"
+    },
     {
       "id": 218,
       "name": "slugma",
@@ -115,17 +126,6 @@
       "totalStats": 480,
       "grade": "R",
       "pulledAt": "2026-11-28T19:07:31.333Z"
-    },
-    {
-      "id": 309,
-      "name": "electrike",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/309.png",
-      "types": [
-        "electric"
-      ],
-      "totalStats": 295,
-      "grade": "N",
-      "pulledAt": "2026-11-28T11:35:19.391Z"
     }
   ],
   "pokemon": {
@@ -672,6 +672,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-17T19:54:38.459Z",
       "lastPulledAt": "2026-09-17T19:54:38.459Z"
+    },
+    "115": {
+      "id": 115,
+      "name": "kangaskhan",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/115.png",
+      "types": [
+        "normal"
+      ],
+      "totalStats": 490,
+      "grade": "R",
+      "pulledAt": "2026-12-03T02:13:03.889Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-03T02:13:03.889Z",
+      "lastPulledAt": "2026-12-03T02:13:03.889Z"
     },
     "116": {
       "id": 116,
