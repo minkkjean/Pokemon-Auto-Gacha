@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 376,
-  "updatedAt": "2026-12-03T02:13:03.889Z",
+  "totalPulls": 377,
+  "updatedAt": "2026-12-04T03:20:10.171Z",
   "lastPull": {
-    "id": 115,
-    "name": "kangaskhan",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/115.png",
+    "id": 147,
+    "name": "dratini",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/147.png",
     "types": [
-      "normal"
+      "dragon"
     ],
-    "totalStats": 490,
-    "grade": "R",
-    "pulledAt": "2026-12-03T02:13:03.889Z"
+    "totalStats": 300,
+    "grade": "N",
+    "pulledAt": "2026-12-04T03:20:10.171Z"
   },
   "pulls": [
+    {
+      "id": 147,
+      "name": "dratini",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/147.png",
+      "types": [
+        "dragon"
+      ],
+      "totalStats": 300,
+      "grade": "N",
+      "pulledAt": "2026-12-04T03:20:10.171Z"
+    },
     {
       "id": 115,
       "name": "kangaskhan",
@@ -114,18 +125,6 @@
       "totalStats": 334,
       "grade": "N",
       "pulledAt": "2026-11-29T00:39:15.897Z"
-    },
-    {
-      "id": 272,
-      "name": "ludicolo",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/272.png",
-      "types": [
-        "water",
-        "grass"
-      ],
-      "totalStats": 480,
-      "grade": "R",
-      "pulledAt": "2026-11-28T19:07:31.333Z"
     }
   ],
   "pokemon": {
@@ -840,6 +839,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-17T20:03:20.104Z",
       "lastPulledAt": "2026-11-17T20:03:20.104Z"
+    },
+    "147": {
+      "id": 147,
+      "name": "dratini",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/147.png",
+      "types": [
+        "dragon"
+      ],
+      "totalStats": 300,
+      "grade": "N",
+      "pulledAt": "2026-12-04T03:20:10.171Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-04T03:20:10.171Z",
+      "lastPulledAt": "2026-12-04T03:20:10.171Z"
     },
     "152": {
       "id": 152,
