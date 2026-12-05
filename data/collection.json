@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 381,
-  "updatedAt": "2026-12-05T12:03:47.069Z",
+  "totalPulls": 382,
+  "updatedAt": "2026-12-05T20:25:36.647Z",
   "lastPull": {
-    "id": 746,
-    "name": "wishiwashi-solo",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/746.png",
+    "id": 460,
+    "name": "abomasnow",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/460.png",
     "types": [
-      "water"
+      "grass",
+      "ice"
     ],
-    "totalStats": 175,
-    "grade": "N",
-    "pulledAt": "2026-12-05T12:03:47.069Z"
+    "totalStats": 494,
+    "grade": "R",
+    "pulledAt": "2026-12-05T20:25:36.647Z"
   },
   "pulls": [
+    {
+      "id": 460,
+      "name": "abomasnow",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/460.png",
+      "types": [
+        "grass",
+        "ice"
+      ],
+      "totalStats": 494,
+      "grade": "R",
+      "pulledAt": "2026-12-05T20:25:36.647Z"
+    },
     {
       "id": 746,
       "name": "wishiwashi-solo",
@@ -113,17 +126,6 @@
       "totalStats": 336,
       "grade": "N",
       "pulledAt": "2026-11-30T15:47:41.818Z"
-    },
-    {
-      "id": 38,
-      "name": "ninetales",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/38.png",
-      "types": [
-        "fire"
-      ],
-      "totalStats": 505,
-      "grade": "SR",
-      "pulledAt": "2026-11-30T04:11:49.967Z"
     }
   ],
   "pokemon": {
@@ -2571,10 +2573,10 @@
       "totalStats": 494,
       "grade": "R",
       "pulledAt": "2026-09-28T08:36:33.303Z",
-      "count": 2,
+      "count": 3,
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-28T08:36:33.303Z",
-      "lastPulledAt": "2026-11-06T07:00:21.435Z"
+      "lastPulledAt": "2026-12-05T20:25:36.647Z"
     },
     "461": {
       "id": 461,
