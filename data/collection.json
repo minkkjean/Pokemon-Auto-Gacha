@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 380,
-  "updatedAt": "2026-12-05T03:09:52.411Z",
+  "totalPulls": 381,
+  "updatedAt": "2026-12-05T12:03:47.069Z",
   "lastPull": {
-    "id": 328,
-    "name": "trapinch",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/328.png",
+    "id": 746,
+    "name": "wishiwashi-solo",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/746.png",
     "types": [
-      "ground"
+      "water"
     ],
-    "totalStats": 290,
+    "totalStats": 175,
     "grade": "N",
-    "pulledAt": "2026-12-05T03:09:52.411Z"
+    "pulledAt": "2026-12-05T12:03:47.069Z"
   },
   "pulls": [
+    {
+      "id": 746,
+      "name": "wishiwashi-solo",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/746.png",
+      "types": [
+        "water"
+      ],
+      "totalStats": 175,
+      "grade": "N",
+      "pulledAt": "2026-12-05T12:03:47.069Z"
+    },
     {
       "id": 328,
       "name": "trapinch",
@@ -113,17 +124,6 @@
       "totalStats": 505,
       "grade": "SR",
       "pulledAt": "2026-11-30T04:11:49.967Z"
-    },
-    {
-      "id": 309,
-      "name": "electrike",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/309.png",
-      "types": [
-        "electric"
-      ],
-      "totalStats": 295,
-      "grade": "N",
-      "pulledAt": "2026-11-29T23:03:07.196Z"
     }
   ],
   "pokemon": {
@@ -3844,6 +3844,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-28T02:51:37.928Z",
       "lastPulledAt": "2026-11-28T02:51:37.928Z"
+    },
+    "746": {
+      "id": 746,
+      "name": "wishiwashi-solo",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/746.png",
+      "types": [
+        "water"
+      ],
+      "totalStats": 175,
+      "grade": "N",
+      "pulledAt": "2026-12-05T12:03:47.069Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-05T12:03:47.069Z",
+      "lastPulledAt": "2026-12-05T12:03:47.069Z"
     },
     "762": {
       "id": 762,
