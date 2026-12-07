@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 385,
-  "updatedAt": "2026-12-06T18:46:21.266Z",
+  "totalPulls": 386,
+  "updatedAt": "2026-12-07T00:43:16.719Z",
   "lastPull": {
-    "id": 749,
-    "name": "mudbray",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/749.png",
+    "id": 921,
+    "name": "pawmi",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/921.png",
     "types": [
-      "ground"
+      "electric"
     ],
-    "totalStats": 385,
+    "totalStats": 240,
     "grade": "N",
-    "pulledAt": "2026-12-06T18:46:21.266Z"
+    "pulledAt": "2026-12-07T00:43:16.719Z"
   },
   "pulls": [
+    {
+      "id": 921,
+      "name": "pawmi",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/921.png",
+      "types": [
+        "electric"
+      ],
+      "totalStats": 240,
+      "grade": "N",
+      "pulledAt": "2026-12-07T00:43:16.719Z"
+    },
     {
       "id": 749,
       "name": "mudbray",
@@ -114,17 +125,6 @@
       "totalStats": 300,
       "grade": "N",
       "pulledAt": "2026-12-04T03:20:10.171Z"
-    },
-    {
-      "id": 115,
-      "name": "kangaskhan",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/115.png",
-      "types": [
-        "normal"
-      ],
-      "totalStats": 490,
-      "grade": "R",
-      "pulledAt": "2026-12-03T02:13:03.889Z"
     }
   ],
   "pokemon": {
@@ -4616,6 +4616,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-09T02:41:01.662Z",
       "lastPulledAt": "2026-11-09T02:41:01.662Z"
+    },
+    "921": {
+      "id": 921,
+      "name": "pawmi",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/921.png",
+      "types": [
+        "electric"
+      ],
+      "totalStats": 240,
+      "grade": "N",
+      "pulledAt": "2026-12-07T00:43:16.719Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-07T00:43:16.719Z",
+      "lastPulledAt": "2026-12-07T00:43:16.719Z"
     },
     "923": {
       "id": 923,
