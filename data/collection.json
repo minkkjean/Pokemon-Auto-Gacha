@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 386,
-  "updatedAt": "2026-12-07T00:43:16.719Z",
+  "totalPulls": 387,
+  "updatedAt": "2026-12-07T09:05:15.111Z",
   "lastPull": {
-    "id": 921,
-    "name": "pawmi",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/921.png",
+    "id": 177,
+    "name": "natu",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/177.png",
     "types": [
-      "electric"
+      "psychic",
+      "flying"
     ],
-    "totalStats": 240,
+    "totalStats": 320,
     "grade": "N",
-    "pulledAt": "2026-12-07T00:43:16.719Z"
+    "pulledAt": "2026-12-07T09:05:15.111Z"
   },
   "pulls": [
+    {
+      "id": 177,
+      "name": "natu",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/177.png",
+      "types": [
+        "psychic",
+        "flying"
+      ],
+      "totalStats": 320,
+      "grade": "N",
+      "pulledAt": "2026-12-07T09:05:15.111Z"
+    },
     {
       "id": 921,
       "name": "pawmi",
@@ -114,17 +127,6 @@
       "totalStats": 680,
       "grade": "SSR",
       "pulledAt": "2026-12-04T13:48:06.199Z"
-    },
-    {
-      "id": 147,
-      "name": "dratini",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/147.png",
-      "types": [
-        "dragon"
-      ],
-      "totalStats": 300,
-      "grade": "N",
-      "pulledAt": "2026-12-04T03:20:10.171Z"
     }
   ],
   "pokemon": {
@@ -973,10 +975,10 @@
       "totalStats": 320,
       "grade": "N",
       "pulledAt": "2026-10-03T23:43:21.883Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-03T23:43:21.883Z",
-      "lastPulledAt": "2026-10-03T23:43:21.883Z"
+      "lastPulledAt": "2026-12-07T09:05:15.111Z"
     },
     "179": {
       "id": 179,
