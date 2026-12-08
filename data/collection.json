@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 388,
-  "updatedAt": "2026-12-07T22:49:12.002Z",
+  "totalPulls": 389,
+  "updatedAt": "2026-12-08T07:57:51.335Z",
   "lastPull": {
-    "id": 971,
-    "name": "greavard",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/971.png",
+    "id": 318,
+    "name": "carvanha",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/318.png",
     "types": [
-      "ghost"
+      "water",
+      "dark"
     ],
-    "totalStats": 290,
+    "totalStats": 305,
     "grade": "N",
-    "pulledAt": "2026-12-07T22:49:12.002Z"
+    "pulledAt": "2026-12-08T07:57:51.335Z"
   },
   "pulls": [
+    {
+      "id": 318,
+      "name": "carvanha",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/318.png",
+      "types": [
+        "water",
+        "dark"
+      ],
+      "totalStats": 305,
+      "grade": "N",
+      "pulledAt": "2026-12-08T07:57:51.335Z"
+    },
     {
       "id": 971,
       "name": "greavard",
@@ -115,17 +128,6 @@
       "totalStats": 290,
       "grade": "N",
       "pulledAt": "2026-12-05T03:09:52.411Z"
-    },
-    {
-      "id": 465,
-      "name": "tangrowth",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/465.png",
-      "types": [
-        "grass"
-      ],
-      "totalStats": 535,
-      "grade": "SR",
-      "pulledAt": "2026-12-04T21:43:21.252Z"
     }
   ],
   "pokemon": {
@@ -1722,6 +1724,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-27T20:27:54.475Z",
       "lastPulledAt": "2026-10-16T04:56:24.223Z"
+    },
+    "318": {
+      "id": 318,
+      "name": "carvanha",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/318.png",
+      "types": [
+        "water",
+        "dark"
+      ],
+      "totalStats": 305,
+      "grade": "N",
+      "pulledAt": "2026-12-08T07:57:51.335Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-08T07:57:51.335Z",
+      "lastPulledAt": "2026-12-08T07:57:51.335Z"
     },
     "319": {
       "id": 319,
