@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 391,
-  "updatedAt": "2026-12-09T04:53:46.461Z",
+  "totalPulls": 392,
+  "updatedAt": "2026-12-09T18:46:12.931Z",
   "lastPull": {
-    "id": 31,
-    "name": "nidoqueen",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/31.png",
+    "id": 881,
+    "name": "arctozolt",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/881.png",
     "types": [
-      "poison",
-      "ground"
+      "electric",
+      "ice"
     ],
     "totalStats": 505,
     "grade": "SR",
-    "pulledAt": "2026-12-09T04:53:46.461Z"
+    "pulledAt": "2026-12-09T18:46:12.931Z"
   },
   "pulls": [
+    {
+      "id": 881,
+      "name": "arctozolt",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/881.png",
+      "types": [
+        "electric",
+        "ice"
+      ],
+      "totalStats": 505,
+      "grade": "SR",
+      "pulledAt": "2026-12-09T18:46:12.931Z"
+    },
     {
       "id": 31,
       "name": "nidoqueen",
@@ -118,18 +130,6 @@
       "totalStats": 600,
       "grade": "SSR",
       "pulledAt": "2026-12-06T01:51:39.940Z"
-    },
-    {
-      "id": 460,
-      "name": "abomasnow",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/460.png",
-      "types": [
-        "grass",
-        "ice"
-      ],
-      "totalStats": 494,
-      "grade": "R",
-      "pulledAt": "2026-12-05T20:25:36.647Z"
     }
   ],
   "pokemon": {
@@ -4493,10 +4493,10 @@
       "totalStats": 505,
       "grade": "SR",
       "pulledAt": "2026-10-16T23:48:35.797Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-16T23:48:35.797Z",
-      "lastPulledAt": "2026-10-16T23:48:35.797Z"
+      "lastPulledAt": "2026-12-09T18:46:12.931Z"
     },
     "882": {
       "id": 882,
