@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 396,
-  "updatedAt": "2026-12-12T08:44:32.394Z",
+  "totalPulls": 397,
+  "updatedAt": "2026-12-13T00:39:14.028Z",
   "lastPull": {
-    "id": 663,
-    "name": "talonflame",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/663.png",
+    "id": 720,
+    "name": "hoopa",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/720.png",
     "types": [
-      "fire",
-      "flying"
+      "psychic",
+      "ghost"
     ],
-    "totalStats": 499,
-    "grade": "R",
-    "pulledAt": "2026-12-12T08:44:32.394Z"
+    "totalStats": 600,
+    "grade": "SSR",
+    "pulledAt": "2026-12-13T00:39:14.028Z"
   },
   "pulls": [
+    {
+      "id": 720,
+      "name": "hoopa",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/720.png",
+      "types": [
+        "psychic",
+        "ghost"
+      ],
+      "totalStats": 600,
+      "grade": "SSR",
+      "pulledAt": "2026-12-13T00:39:14.028Z"
+    },
     {
       "id": 663,
       "name": "talonflame",
@@ -121,18 +133,6 @@
       "totalStats": 290,
       "grade": "N",
       "pulledAt": "2026-12-07T22:49:12.002Z"
-    },
-    {
-      "id": 177,
-      "name": "natu",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/177.png",
-      "types": [
-        "psychic",
-        "flying"
-      ],
-      "totalStats": 320,
-      "grade": "N",
-      "pulledAt": "2026-12-07T09:05:15.111Z"
     }
   ],
   "pokemon": {
@@ -3809,6 +3809,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-20T07:06:59.489Z",
       "lastPulledAt": "2026-09-20T07:06:59.489Z"
+    },
+    "720": {
+      "id": 720,
+      "name": "hoopa",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/720.png",
+      "types": [
+        "psychic",
+        "ghost"
+      ],
+      "totalStats": 600,
+      "grade": "SSR",
+      "pulledAt": "2026-12-13T00:39:14.028Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-13T00:39:14.028Z",
+      "lastPulledAt": "2026-12-13T00:39:14.028Z"
     },
     "724": {
       "id": 724,
