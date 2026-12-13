@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 397,
-  "updatedAt": "2026-12-13T00:39:14.028Z",
+  "totalPulls": 398,
+  "updatedAt": "2026-12-13T13:55:01.419Z",
   "lastPull": {
-    "id": 720,
-    "name": "hoopa",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/720.png",
+    "id": 851,
+    "name": "centiskorch",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/851.png",
     "types": [
-      "psychic",
-      "ghost"
+      "fire",
+      "bug"
     ],
-    "totalStats": 600,
-    "grade": "SSR",
-    "pulledAt": "2026-12-13T00:39:14.028Z"
+    "totalStats": 525,
+    "grade": "SR",
+    "pulledAt": "2026-12-13T13:55:01.419Z"
   },
   "pulls": [
+    {
+      "id": 851,
+      "name": "centiskorch",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/851.png",
+      "types": [
+        "fire",
+        "bug"
+      ],
+      "totalStats": 525,
+      "grade": "SR",
+      "pulledAt": "2026-12-13T13:55:01.419Z"
+    },
     {
       "id": 720,
       "name": "hoopa",
@@ -122,17 +134,6 @@
       "totalStats": 305,
       "grade": "N",
       "pulledAt": "2026-12-08T07:57:51.335Z"
-    },
-    {
-      "id": 971,
-      "name": "greavard",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/971.png",
-      "types": [
-        "ghost"
-      ],
-      "totalStats": 290,
-      "grade": "N",
-      "pulledAt": "2026-12-07T22:49:12.002Z"
     }
   ],
   "pokemon": {
@@ -4315,6 +4316,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-23T20:30:47.016Z",
       "lastPulledAt": "2026-09-23T20:30:47.016Z"
+    },
+    "851": {
+      "id": 851,
+      "name": "centiskorch",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/851.png",
+      "types": [
+        "fire",
+        "bug"
+      ],
+      "totalStats": 525,
+      "grade": "SR",
+      "pulledAt": "2026-12-13T13:55:01.419Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-13T13:55:01.419Z",
+      "lastPulledAt": "2026-12-13T13:55:01.419Z"
     },
     "854": {
       "id": 854,
