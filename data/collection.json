@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 400,
-  "updatedAt": "2026-12-14T22:15:26.448Z",
+  "totalPulls": 401,
+  "updatedAt": "2026-12-15T16:04:38.473Z",
   "lastPull": {
-    "id": 139,
-    "name": "omastar",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/139.png",
+    "id": 375,
+    "name": "metang",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/375.png",
     "types": [
-      "rock",
-      "water"
+      "steel",
+      "psychic"
     ],
-    "totalStats": 495,
+    "totalStats": 420,
     "grade": "R",
-    "pulledAt": "2026-12-14T22:15:26.448Z"
+    "pulledAt": "2026-12-15T16:04:38.473Z"
   },
   "pulls": [
+    {
+      "id": 375,
+      "name": "metang",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/375.png",
+      "types": [
+        "steel",
+        "psychic"
+      ],
+      "totalStats": 420,
+      "grade": "R",
+      "pulledAt": "2026-12-15T16:04:38.473Z"
+    },
     {
       "id": 139,
       "name": "omastar",
@@ -121,18 +133,6 @@
       "totalStats": 505,
       "grade": "SR",
       "pulledAt": "2026-12-09T18:46:12.931Z"
-    },
-    {
-      "id": 31,
-      "name": "nidoqueen",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/31.png",
-      "types": [
-        "poison",
-        "ground"
-      ],
-      "totalStats": 505,
-      "grade": "SR",
-      "pulledAt": "2026-12-09T04:53:46.461Z"
     }
   ],
   "pokemon": {
@@ -2144,10 +2144,10 @@
       "totalStats": 420,
       "grade": "R",
       "pulledAt": "2026-11-08T07:53:43.784Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-08T07:53:43.784Z",
-      "lastPulledAt": "2026-11-08T07:53:43.784Z"
+      "lastPulledAt": "2026-12-15T16:04:38.473Z"
     },
     "377": {
       "id": 377,
