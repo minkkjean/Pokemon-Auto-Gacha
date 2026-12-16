@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 401,
-  "updatedAt": "2026-12-15T16:04:38.473Z",
+  "totalPulls": 402,
+  "updatedAt": "2026-12-16T07:41:38.936Z",
   "lastPull": {
-    "id": 375,
-    "name": "metang",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/375.png",
+    "id": 239,
+    "name": "elekid",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/239.png",
     "types": [
-      "steel",
-      "psychic"
+      "electric"
     ],
-    "totalStats": 420,
-    "grade": "R",
-    "pulledAt": "2026-12-15T16:04:38.473Z"
+    "totalStats": 360,
+    "grade": "N",
+    "pulledAt": "2026-12-16T07:41:38.936Z"
   },
   "pulls": [
+    {
+      "id": 239,
+      "name": "elekid",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/239.png",
+      "types": [
+        "electric"
+      ],
+      "totalStats": 360,
+      "grade": "N",
+      "pulledAt": "2026-12-16T07:41:38.936Z"
+    },
     {
       "id": 375,
       "name": "metang",
@@ -121,18 +131,6 @@
       "totalStats": 411,
       "grade": "R",
       "pulledAt": "2026-12-10T07:57:12.759Z"
-    },
-    {
-      "id": 881,
-      "name": "arctozolt",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/881.png",
-      "types": [
-        "electric",
-        "ice"
-      ],
-      "totalStats": 505,
-      "grade": "SR",
-      "pulledAt": "2026-12-09T18:46:12.931Z"
     }
   ],
   "pokemon": {
@@ -1344,6 +1342,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-28T17:01:00.716Z",
       "lastPulledAt": "2026-09-28T17:01:00.716Z"
+    },
+    "239": {
+      "id": 239,
+      "name": "elekid",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/239.png",
+      "types": [
+        "electric"
+      ],
+      "totalStats": 360,
+      "grade": "N",
+      "pulledAt": "2026-12-16T07:41:38.936Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-16T07:41:38.936Z",
+      "lastPulledAt": "2026-12-16T07:41:38.936Z"
     },
     "240": {
       "id": 240,
