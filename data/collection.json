@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 402,
-  "updatedAt": "2026-12-16T07:41:38.936Z",
+  "totalPulls": 403,
+  "updatedAt": "2026-12-16T18:27:14.082Z",
   "lastPull": {
-    "id": 239,
-    "name": "elekid",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/239.png",
+    "id": 638,
+    "name": "cobalion",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/638.png",
     "types": [
-      "electric"
+      "steel",
+      "fighting"
     ],
-    "totalStats": 360,
-    "grade": "N",
-    "pulledAt": "2026-12-16T07:41:38.936Z"
+    "totalStats": 580,
+    "grade": "SR",
+    "pulledAt": "2026-12-16T18:27:14.082Z"
   },
   "pulls": [
+    {
+      "id": 638,
+      "name": "cobalion",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/638.png",
+      "types": [
+        "steel",
+        "fighting"
+      ],
+      "totalStats": 580,
+      "grade": "SR",
+      "pulledAt": "2026-12-16T18:27:14.082Z"
+    },
     {
       "id": 239,
       "name": "elekid",
@@ -119,18 +132,6 @@
       "totalStats": 670,
       "grade": "SSR",
       "pulledAt": "2026-12-11T01:25:36.457Z"
-    },
-    {
-      "id": 666,
-      "name": "vivillon",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/666.png",
-      "types": [
-        "bug",
-        "flying"
-      ],
-      "totalStats": 411,
-      "grade": "R",
-      "pulledAt": "2026-12-10T07:57:12.759Z"
     }
   ],
   "pokemon": {
@@ -3353,6 +3354,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-24T04:51:27.864Z",
       "lastPulledAt": "2026-11-24T04:51:27.864Z"
+    },
+    "638": {
+      "id": 638,
+      "name": "cobalion",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/638.png",
+      "types": [
+        "steel",
+        "fighting"
+      ],
+      "totalStats": 580,
+      "grade": "SR",
+      "pulledAt": "2026-12-16T18:27:14.082Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-16T18:27:14.082Z",
+      "lastPulledAt": "2026-12-16T18:27:14.082Z"
     },
     "639": {
       "id": 639,
