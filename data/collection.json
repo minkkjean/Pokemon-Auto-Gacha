@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 407,
-  "updatedAt": "2026-12-17T18:44:55.085Z",
+  "totalPulls": 408,
+  "updatedAt": "2026-12-17T22:35:48.823Z",
   "lastPull": {
-    "id": 335,
-    "name": "zangoose",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/335.png",
+    "id": 972,
+    "name": "houndstone",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/972.png",
     "types": [
-      "normal"
+      "ghost"
     ],
-    "totalStats": 458,
+    "totalStats": 488,
     "grade": "R",
-    "pulledAt": "2026-12-17T18:44:55.085Z"
+    "pulledAt": "2026-12-17T22:35:48.823Z"
   },
   "pulls": [
+    {
+      "id": 972,
+      "name": "houndstone",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/972.png",
+      "types": [
+        "ghost"
+      ],
+      "totalStats": 488,
+      "grade": "R",
+      "pulledAt": "2026-12-17T22:35:48.823Z"
+    },
     {
       "id": 335,
       "name": "zangoose",
@@ -117,18 +128,6 @@
       "totalStats": 440,
       "grade": "R",
       "pulledAt": "2026-12-14T04:55:53.630Z"
-    },
-    {
-      "id": 851,
-      "name": "centiskorch",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/851.png",
-      "types": [
-        "fire",
-        "bug"
-      ],
-      "totalStats": 525,
-      "grade": "SR",
-      "pulledAt": "2026-12-13T13:55:01.419Z"
     }
   ],
   "pokemon": {
@@ -5196,10 +5195,10 @@
       "totalStats": 488,
       "grade": "R",
       "pulledAt": "2026-11-04T23:33:26.761Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-04T23:33:26.761Z",
-      "lastPulledAt": "2026-11-04T23:33:26.761Z"
+      "lastPulledAt": "2026-12-17T22:35:48.823Z"
     },
     "974": {
       "id": 974,
