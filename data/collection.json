@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 403,
-  "updatedAt": "2026-12-16T18:27:14.082Z",
+  "totalPulls": 404,
+  "updatedAt": "2026-12-17T00:33:42.584Z",
   "lastPull": {
-    "id": 638,
-    "name": "cobalion",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/638.png",
+    "id": 392,
+    "name": "infernape",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/392.png",
     "types": [
-      "steel",
+      "fire",
       "fighting"
     ],
-    "totalStats": 580,
+    "totalStats": 534,
     "grade": "SR",
-    "pulledAt": "2026-12-16T18:27:14.082Z"
+    "pulledAt": "2026-12-17T00:33:42.584Z"
   },
   "pulls": [
+    {
+      "id": 392,
+      "name": "infernape",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/392.png",
+      "types": [
+        "fire",
+        "fighting"
+      ],
+      "totalStats": 534,
+      "grade": "SR",
+      "pulledAt": "2026-12-17T00:33:42.584Z"
+    },
     {
       "id": 638,
       "name": "cobalion",
@@ -120,18 +132,6 @@
       "totalStats": 448,
       "grade": "R",
       "pulledAt": "2026-12-11T17:03:28.323Z"
-    },
-    {
-      "id": 1007,
-      "name": "koraidon",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1007.png",
-      "types": [
-        "fighting",
-        "dragon"
-      ],
-      "totalStats": 670,
-      "grade": "SSR",
-      "pulledAt": "2026-12-11T01:25:36.457Z"
     }
   ],
   "pokemon": {
@@ -2269,6 +2269,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-03T02:23:32.928Z",
       "lastPulledAt": "2026-10-03T02:23:32.928Z"
+    },
+    "392": {
+      "id": 392,
+      "name": "infernape",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/392.png",
+      "types": [
+        "fire",
+        "fighting"
+      ],
+      "totalStats": 534,
+      "grade": "SR",
+      "pulledAt": "2026-12-17T00:33:42.584Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-17T00:33:42.584Z",
+      "lastPulledAt": "2026-12-17T00:33:42.584Z"
     },
     "393": {
       "id": 393,
