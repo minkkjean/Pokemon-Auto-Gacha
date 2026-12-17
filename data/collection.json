@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 406,
-  "updatedAt": "2026-12-17T13:48:26.901Z",
+  "totalPulls": 407,
+  "updatedAt": "2026-12-17T18:44:55.085Z",
   "lastPull": {
-    "id": 327,
-    "name": "spinda",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/327.png",
+    "id": 335,
+    "name": "zangoose",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/335.png",
     "types": [
       "normal"
     ],
-    "totalStats": 360,
-    "grade": "N",
-    "pulledAt": "2026-12-17T13:48:26.901Z"
+    "totalStats": 458,
+    "grade": "R",
+    "pulledAt": "2026-12-17T18:44:55.085Z"
   },
   "pulls": [
+    {
+      "id": 335,
+      "name": "zangoose",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/335.png",
+      "types": [
+        "normal"
+      ],
+      "totalStats": 458,
+      "grade": "R",
+      "pulledAt": "2026-12-17T18:44:55.085Z"
+    },
     {
       "id": 327,
       "name": "spinda",
@@ -118,18 +129,6 @@
       "totalStats": 525,
       "grade": "SR",
       "pulledAt": "2026-12-13T13:55:01.419Z"
-    },
-    {
-      "id": 720,
-      "name": "hoopa",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/720.png",
-      "types": [
-        "psychic",
-        "ghost"
-      ],
-      "totalStats": 600,
-      "grade": "SSR",
-      "pulledAt": "2026-12-13T00:39:14.028Z"
     }
   ],
   "pokemon": {
@@ -1929,6 +1928,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-10T18:54:21.082Z",
       "lastPulledAt": "2026-11-10T18:54:21.082Z"
+    },
+    "335": {
+      "id": 335,
+      "name": "zangoose",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/335.png",
+      "types": [
+        "normal"
+      ],
+      "totalStats": 458,
+      "grade": "R",
+      "pulledAt": "2026-12-17T18:44:55.085Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-17T18:44:55.085Z",
+      "lastPulledAt": "2026-12-17T18:44:55.085Z"
     },
     "336": {
       "id": 336,
