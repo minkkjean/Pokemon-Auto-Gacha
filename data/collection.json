@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 408,
-  "updatedAt": "2026-12-17T22:35:48.823Z",
+  "totalPulls": 409,
+  "updatedAt": "2026-12-18T01:46:38.576Z",
   "lastPull": {
-    "id": 972,
-    "name": "houndstone",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/972.png",
+    "id": 759,
+    "name": "stufful",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/759.png",
     "types": [
-      "ghost"
+      "normal",
+      "fighting"
     ],
-    "totalStats": 488,
-    "grade": "R",
-    "pulledAt": "2026-12-17T22:35:48.823Z"
+    "totalStats": 340,
+    "grade": "N",
+    "pulledAt": "2026-12-18T01:46:38.576Z"
   },
   "pulls": [
+    {
+      "id": 759,
+      "name": "stufful",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/759.png",
+      "types": [
+        "normal",
+        "fighting"
+      ],
+      "totalStats": 340,
+      "grade": "N",
+      "pulledAt": "2026-12-18T01:46:38.576Z"
+    },
     {
       "id": 972,
       "name": "houndstone",
@@ -117,17 +130,6 @@
       "totalStats": 495,
       "grade": "R",
       "pulledAt": "2026-12-14T22:15:26.448Z"
-    },
-    {
-      "id": 352,
-      "name": "kecleon",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/352.png",
-      "types": [
-        "normal"
-      ],
-      "totalStats": 440,
-      "grade": "R",
-      "pulledAt": "2026-12-14T04:55:53.630Z"
     }
   ],
   "pokemon": {
@@ -4083,6 +4085,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-12-06T18:46:21.266Z",
       "lastPulledAt": "2026-12-06T18:46:21.266Z"
+    },
+    "759": {
+      "id": 759,
+      "name": "stufful",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/759.png",
+      "types": [
+        "normal",
+        "fighting"
+      ],
+      "totalStats": 340,
+      "grade": "N",
+      "pulledAt": "2026-12-18T01:46:38.576Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-18T01:46:38.576Z",
+      "lastPulledAt": "2026-12-18T01:46:38.576Z"
     },
     "762": {
       "id": 762,
