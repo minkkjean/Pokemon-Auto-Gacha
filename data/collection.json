@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 415,
-  "updatedAt": "2026-12-19T13:13:07.564Z",
+  "totalPulls": 416,
+  "updatedAt": "2026-12-19T17:43:20.607Z",
   "lastPull": {
-    "id": 773,
-    "name": "silvally",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/773.png",
+    "id": 56,
+    "name": "mankey",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/56.png",
     "types": [
-      "normal"
+      "fighting"
     ],
-    "totalStats": 570,
-    "grade": "SR",
-    "pulledAt": "2026-12-19T13:13:07.564Z"
+    "totalStats": 305,
+    "grade": "N",
+    "pulledAt": "2026-12-19T17:43:20.607Z"
   },
   "pulls": [
+    {
+      "id": 56,
+      "name": "mankey",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/56.png",
+      "types": [
+        "fighting"
+      ],
+      "totalStats": 305,
+      "grade": "N",
+      "pulledAt": "2026-12-19T17:43:20.607Z"
+    },
     {
       "id": 773,
       "name": "silvally",
@@ -117,17 +128,6 @@
       "totalStats": 458,
       "grade": "R",
       "pulledAt": "2026-12-17T18:44:55.085Z"
-    },
-    {
-      "id": 327,
-      "name": "spinda",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/327.png",
-      "types": [
-        "normal"
-      ],
-      "totalStats": 360,
-      "grade": "N",
-      "pulledAt": "2026-12-17T13:48:26.901Z"
     }
   ],
   "pokemon": {
@@ -421,10 +421,10 @@
       "totalStats": 305,
       "grade": "N",
       "pulledAt": "2026-09-19T01:05:51.603Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-19T01:05:51.603Z",
-      "lastPulledAt": "2026-09-19T01:05:51.603Z"
+      "lastPulledAt": "2026-12-19T17:43:20.607Z"
     },
     "66": {
       "id": 66,
