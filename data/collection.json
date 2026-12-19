@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 413,
-  "updatedAt": "2026-12-18T22:44:47.546Z",
+  "totalPulls": 414,
+  "updatedAt": "2026-12-19T07:04:24.936Z",
   "lastPull": {
-    "id": 485,
-    "name": "heatran",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/485.png",
+    "id": 699,
+    "name": "aurorus",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/699.png",
     "types": [
-      "fire",
-      "steel"
+      "rock",
+      "ice"
     ],
-    "totalStats": 600,
-    "grade": "SSR",
-    "pulledAt": "2026-12-18T22:44:47.546Z"
+    "totalStats": 521,
+    "grade": "SR",
+    "pulledAt": "2026-12-19T07:04:24.936Z"
   },
   "pulls": [
+    {
+      "id": 699,
+      "name": "aurorus",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/699.png",
+      "types": [
+        "rock",
+        "ice"
+      ],
+      "totalStats": 521,
+      "grade": "SR",
+      "pulledAt": "2026-12-19T07:04:24.936Z"
+    },
     {
       "id": 485,
       "name": "heatran",
@@ -118,18 +130,6 @@
       "totalStats": 405,
       "grade": "R",
       "pulledAt": "2026-12-17T06:37:42.196Z"
-    },
-    {
-      "id": 392,
-      "name": "infernape",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/392.png",
-      "types": [
-        "fire",
-        "fighting"
-      ],
-      "totalStats": 534,
-      "grade": "SR",
-      "pulledAt": "2026-12-17T00:33:42.584Z"
     }
   ],
   "pokemon": {
@@ -3785,10 +3785,10 @@
       "totalStats": 521,
       "grade": "SR",
       "pulledAt": "2026-10-17T23:31:37.090Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-17T23:31:37.090Z",
-      "lastPulledAt": "2026-10-17T23:31:37.090Z"
+      "lastPulledAt": "2026-12-19T07:04:24.936Z"
     },
     "702": {
       "id": 702,
