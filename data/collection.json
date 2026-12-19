@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 416,
-  "updatedAt": "2026-12-19T17:43:20.607Z",
+  "totalPulls": 417,
+  "updatedAt": "2026-12-19T20:37:06.570Z",
   "lastPull": {
-    "id": 56,
-    "name": "mankey",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/56.png",
+    "id": 1006,
+    "name": "iron-valiant",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1006.png",
     "types": [
+      "fairy",
       "fighting"
     ],
-    "totalStats": 305,
-    "grade": "N",
-    "pulledAt": "2026-12-19T17:43:20.607Z"
+    "totalStats": 590,
+    "grade": "SR",
+    "pulledAt": "2026-12-19T20:37:06.570Z"
   },
   "pulls": [
+    {
+      "id": 1006,
+      "name": "iron-valiant",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1006.png",
+      "types": [
+        "fairy",
+        "fighting"
+      ],
+      "totalStats": 590,
+      "grade": "SR",
+      "pulledAt": "2026-12-19T20:37:06.570Z"
+    },
     {
       "id": 56,
       "name": "mankey",
@@ -117,17 +130,6 @@
       "totalStats": 488,
       "grade": "R",
       "pulledAt": "2026-12-17T22:35:48.823Z"
-    },
-    {
-      "id": 335,
-      "name": "zangoose",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/335.png",
-      "types": [
-        "normal"
-      ],
-      "totalStats": 458,
-      "grade": "R",
-      "pulledAt": "2026-12-17T18:44:55.085Z"
     }
   ],
   "pokemon": {
@@ -5542,10 +5544,10 @@
       "totalStats": 590,
       "grade": "SR",
       "pulledAt": "2026-10-22T17:38:26.885Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-22T17:38:26.885Z",
-      "lastPulledAt": "2026-10-22T17:38:26.885Z"
+      "lastPulledAt": "2026-12-19T20:37:06.570Z"
     },
     "1007": {
       "id": 1007,
