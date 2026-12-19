@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 414,
-  "updatedAt": "2026-12-19T07:04:24.936Z",
+  "totalPulls": 415,
+  "updatedAt": "2026-12-19T13:13:07.564Z",
   "lastPull": {
-    "id": 699,
-    "name": "aurorus",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/699.png",
+    "id": 773,
+    "name": "silvally",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/773.png",
     "types": [
-      "rock",
-      "ice"
+      "normal"
     ],
-    "totalStats": 521,
+    "totalStats": 570,
     "grade": "SR",
-    "pulledAt": "2026-12-19T07:04:24.936Z"
+    "pulledAt": "2026-12-19T13:13:07.564Z"
   },
   "pulls": [
+    {
+      "id": 773,
+      "name": "silvally",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/773.png",
+      "types": [
+        "normal"
+      ],
+      "totalStats": 570,
+      "grade": "SR",
+      "pulledAt": "2026-12-19T13:13:07.564Z"
+    },
     {
       "id": 699,
       "name": "aurorus",
@@ -118,18 +128,6 @@
       "totalStats": 360,
       "grade": "N",
       "pulledAt": "2026-12-17T13:48:26.901Z"
-    },
-    {
-      "id": 93,
-      "name": "haunter",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/93.png",
-      "types": [
-        "ghost",
-        "poison"
-      ],
-      "totalStats": 405,
-      "grade": "R",
-      "pulledAt": "2026-12-17T06:37:42.196Z"
     }
   ],
   "pokemon": {
@@ -4208,6 +4206,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-24T23:34:17.583Z",
       "lastPulledAt": "2026-09-24T23:34:17.583Z"
+    },
+    "773": {
+      "id": 773,
+      "name": "silvally",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/773.png",
+      "types": [
+        "normal"
+      ],
+      "totalStats": 570,
+      "grade": "SR",
+      "pulledAt": "2026-12-19T13:13:07.564Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-19T13:13:07.564Z",
+      "lastPulledAt": "2026-12-19T13:13:07.564Z"
     },
     "783": {
       "id": 783,
