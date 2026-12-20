@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 421,
-  "updatedAt": "2026-12-20T14:52:51.991Z",
+  "totalPulls": 422,
+  "updatedAt": "2026-12-20T19:13:37.908Z",
   "lastPull": {
-    "id": 780,
-    "name": "drampa",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/780.png",
+    "id": 806,
+    "name": "blacephalon",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/806.png",
     "types": [
-      "normal",
-      "dragon"
+      "fire",
+      "ghost"
     ],
-    "totalStats": 485,
-    "grade": "R",
-    "pulledAt": "2026-12-20T14:52:51.991Z"
+    "totalStats": 570,
+    "grade": "SR",
+    "pulledAt": "2026-12-20T19:13:37.908Z"
   },
   "pulls": [
+    {
+      "id": 806,
+      "name": "blacephalon",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/806.png",
+      "types": [
+        "fire",
+        "ghost"
+      ],
+      "totalStats": 570,
+      "grade": "SR",
+      "pulledAt": "2026-12-20T19:13:37.908Z"
+    },
     {
       "id": 780,
       "name": "drampa",
@@ -120,17 +132,6 @@
       "totalStats": 600,
       "grade": "SSR",
       "pulledAt": "2026-12-18T22:44:47.546Z"
-    },
-    {
-      "id": 258,
-      "name": "mudkip",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/258.png",
-      "types": [
-        "water"
-      ],
-      "totalStats": 310,
-      "grade": "N",
-      "pulledAt": "2026-12-18T19:05:05.446Z"
     }
   ],
   "pokemon": {
@@ -4351,6 +4352,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-16T01:44:38.498Z",
       "lastPulledAt": "2026-09-16T01:44:38.498Z"
+    },
+    "806": {
+      "id": 806,
+      "name": "blacephalon",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/806.png",
+      "types": [
+        "fire",
+        "ghost"
+      ],
+      "totalStats": 570,
+      "grade": "SR",
+      "pulledAt": "2026-12-20T19:13:37.908Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-20T19:13:37.908Z",
+      "lastPulledAt": "2026-12-20T19:13:37.908Z"
     },
     "808": {
       "id": 808,
