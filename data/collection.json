@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 422,
-  "updatedAt": "2026-12-20T19:13:37.908Z",
+  "totalPulls": 423,
+  "updatedAt": "2026-12-20T22:34:44.440Z",
   "lastPull": {
-    "id": 806,
-    "name": "blacephalon",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/806.png",
+    "id": 745,
+    "name": "lycanroc-midday",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/745.png",
     "types": [
-      "fire",
-      "ghost"
+      "rock"
     ],
-    "totalStats": 570,
-    "grade": "SR",
-    "pulledAt": "2026-12-20T19:13:37.908Z"
+    "totalStats": 487,
+    "grade": "R",
+    "pulledAt": "2026-12-20T22:34:44.440Z"
   },
   "pulls": [
+    {
+      "id": 745,
+      "name": "lycanroc-midday",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/745.png",
+      "types": [
+        "rock"
+      ],
+      "totalStats": 487,
+      "grade": "R",
+      "pulledAt": "2026-12-20T22:34:44.440Z"
+    },
     {
       "id": 806,
       "name": "blacephalon",
@@ -120,18 +130,6 @@
       "totalStats": 521,
       "grade": "SR",
       "pulledAt": "2026-12-19T07:04:24.936Z"
-    },
-    {
-      "id": 485,
-      "name": "heatran",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/485.png",
-      "types": [
-        "fire",
-        "steel"
-      ],
-      "totalStats": 600,
-      "grade": "SSR",
-      "pulledAt": "2026-12-18T22:44:47.546Z"
     }
   ],
   "pokemon": {
@@ -4132,10 +4130,10 @@
       "totalStats": 487,
       "grade": "R",
       "pulledAt": "2026-11-28T02:51:37.928Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-28T02:51:37.928Z",
-      "lastPulledAt": "2026-11-28T02:51:37.928Z"
+      "lastPulledAt": "2026-12-20T22:34:44.440Z"
     },
     "746": {
       "id": 746,
