@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 424,
-  "updatedAt": "2026-12-21T01:32:59.109Z",
+  "totalPulls": 425,
+  "updatedAt": "2026-12-21T07:54:05.166Z",
   "lastPull": {
-    "id": 562,
-    "name": "yamask",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/562.png",
+    "id": 444,
+    "name": "gabite",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/444.png",
     "types": [
-      "ghost"
+      "dragon",
+      "ground"
     ],
-    "totalStats": 303,
-    "grade": "N",
-    "pulledAt": "2026-12-21T01:32:59.109Z"
+    "totalStats": 410,
+    "grade": "R",
+    "pulledAt": "2026-12-21T07:54:05.166Z"
   },
   "pulls": [
+    {
+      "id": 444,
+      "name": "gabite",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/444.png",
+      "types": [
+        "dragon",
+        "ground"
+      ],
+      "totalStats": 410,
+      "grade": "R",
+      "pulledAt": "2026-12-21T07:54:05.166Z"
+    },
     {
       "id": 562,
       "name": "yamask",
@@ -118,17 +131,6 @@
       "totalStats": 305,
       "grade": "N",
       "pulledAt": "2026-12-19T17:43:20.607Z"
-    },
-    {
-      "id": 773,
-      "name": "silvally",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/773.png",
-      "types": [
-        "normal"
-      ],
-      "totalStats": 570,
-      "grade": "SR",
-      "pulledAt": "2026-12-19T13:13:07.564Z"
     }
   ],
   "pokemon": {
@@ -2658,6 +2660,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-17T19:41:41.348Z",
       "lastPulledAt": "2026-10-17T19:41:41.348Z"
+    },
+    "444": {
+      "id": 444,
+      "name": "gabite",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/444.png",
+      "types": [
+        "dragon",
+        "ground"
+      ],
+      "totalStats": 410,
+      "grade": "R",
+      "pulledAt": "2026-12-21T07:54:05.166Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-21T07:54:05.166Z",
+      "lastPulledAt": "2026-12-21T07:54:05.166Z"
     },
     "447": {
       "id": 447,
