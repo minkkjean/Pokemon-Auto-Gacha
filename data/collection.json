@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 431,
-  "updatedAt": "2026-12-23T00:45:54.631Z",
+  "totalPulls": 432,
+  "updatedAt": "2026-12-23T06:38:55.911Z",
   "lastPull": {
-    "id": 550,
-    "name": "basculin-red-striped",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/550.png",
+    "id": 344,
+    "name": "claydol",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/344.png",
     "types": [
-      "water"
+      "ground",
+      "psychic"
     ],
-    "totalStats": 460,
-    "grade": "R",
-    "pulledAt": "2026-12-23T00:45:54.631Z"
+    "totalStats": 500,
+    "grade": "SR",
+    "pulledAt": "2026-12-23T06:38:55.911Z"
   },
   "pulls": [
+    {
+      "id": 344,
+      "name": "claydol",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/344.png",
+      "types": [
+        "ground",
+        "psychic"
+      ],
+      "totalStats": 500,
+      "grade": "SR",
+      "pulledAt": "2026-12-23T06:38:55.911Z"
+    },
     {
       "id": 550,
       "name": "basculin-red-striped",
@@ -117,18 +130,6 @@
       "totalStats": 487,
       "grade": "R",
       "pulledAt": "2026-12-20T22:34:44.440Z"
-    },
-    {
-      "id": 806,
-      "name": "blacephalon",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/806.png",
-      "types": [
-        "fire",
-        "ghost"
-      ],
-      "totalStats": 570,
-      "grade": "SR",
-      "pulledAt": "2026-12-20T19:13:37.908Z"
     }
   ],
   "pokemon": {
@@ -2065,10 +2066,10 @@
       "totalStats": 500,
       "grade": "SR",
       "pulledAt": "2026-09-18T05:45:38.840Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-18T05:45:38.840Z",
-      "lastPulledAt": "2026-09-18T05:45:38.840Z"
+      "lastPulledAt": "2026-12-23T06:38:55.911Z"
     },
     "347": {
       "id": 347,
