@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 430,
-  "updatedAt": "2026-12-22T20:32:55.533Z",
+  "totalPulls": 431,
+  "updatedAt": "2026-12-23T00:45:54.631Z",
   "lastPull": {
-    "id": 34,
-    "name": "nidoking",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/34.png",
+    "id": 550,
+    "name": "basculin-red-striped",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/550.png",
     "types": [
-      "poison",
-      "ground"
+      "water"
     ],
-    "totalStats": 505,
-    "grade": "SR",
-    "pulledAt": "2026-12-22T20:32:55.533Z"
+    "totalStats": 460,
+    "grade": "R",
+    "pulledAt": "2026-12-23T00:45:54.631Z"
   },
   "pulls": [
+    {
+      "id": 550,
+      "name": "basculin-red-striped",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/550.png",
+      "types": [
+        "water"
+      ],
+      "totalStats": 460,
+      "grade": "R",
+      "pulledAt": "2026-12-23T00:45:54.631Z"
+    },
     {
       "id": 34,
       "name": "nidoking",
@@ -119,18 +129,6 @@
       "totalStats": 570,
       "grade": "SR",
       "pulledAt": "2026-12-20T19:13:37.908Z"
-    },
-    {
-      "id": 780,
-      "name": "drampa",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/780.png",
-      "types": [
-        "normal",
-        "dragon"
-      ],
-      "totalStats": 485,
-      "grade": "R",
-      "pulledAt": "2026-12-20T14:52:51.991Z"
     }
   ],
   "pokemon": {
@@ -3183,10 +3181,10 @@
       "totalStats": 460,
       "grade": "R",
       "pulledAt": "2026-10-29T21:21:49.682Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-29T21:21:49.682Z",
-      "lastPulledAt": "2026-10-29T21:21:49.682Z"
+      "lastPulledAt": "2026-12-23T00:45:54.631Z"
     },
     "559": {
       "id": 559,
