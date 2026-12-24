@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 436,
-  "updatedAt": "2026-12-24T06:37:00.188Z",
+  "totalPulls": 437,
+  "updatedAt": "2026-12-24T14:23:43.503Z",
   "lastPull": {
-    "id": 915,
-    "name": "lechonk",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/915.png",
+    "id": 229,
+    "name": "houndoom",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/229.png",
     "types": [
-      "normal"
+      "dark",
+      "fire"
     ],
-    "totalStats": 254,
-    "grade": "N",
-    "pulledAt": "2026-12-24T06:37:00.188Z"
+    "totalStats": 500,
+    "grade": "SR",
+    "pulledAt": "2026-12-24T14:23:43.503Z"
   },
   "pulls": [
+    {
+      "id": 229,
+      "name": "houndoom",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/229.png",
+      "types": [
+        "dark",
+        "fire"
+      ],
+      "totalStats": 500,
+      "grade": "SR",
+      "pulledAt": "2026-12-24T14:23:43.503Z"
+    },
     {
       "id": 915,
       "name": "lechonk",
@@ -118,17 +131,6 @@
       "totalStats": 420,
       "grade": "R",
       "pulledAt": "2026-12-22T06:26:38.027Z"
-    },
-    {
-      "id": 924,
-      "name": "tandemaus",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/924.png",
-      "types": [
-        "normal"
-      ],
-      "totalStats": 305,
-      "grade": "N",
-      "pulledAt": "2026-12-21T23:50:34.597Z"
     }
   ],
   "pokemon": {
@@ -1384,10 +1386,10 @@
       "totalStats": 500,
       "grade": "SR",
       "pulledAt": "2026-09-28T17:01:00.716Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-28T17:01:00.716Z",
-      "lastPulledAt": "2026-09-28T17:01:00.716Z"
+      "lastPulledAt": "2026-12-24T14:23:43.503Z"
     },
     "239": {
       "id": 239,
