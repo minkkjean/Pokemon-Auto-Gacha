@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 434,
-  "updatedAt": "2026-12-23T20:07:36.725Z",
+  "totalPulls": 435,
+  "updatedAt": "2026-12-24T00:22:03.517Z",
   "lastPull": {
-    "id": 723,
-    "name": "dartrix",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/723.png",
+    "id": 326,
+    "name": "grumpig",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/326.png",
     "types": [
-      "grass",
-      "flying"
+      "psychic"
     ],
-    "totalStats": 420,
+    "totalStats": 470,
     "grade": "R",
-    "pulledAt": "2026-12-23T20:07:36.725Z"
+    "pulledAt": "2026-12-24T00:22:03.517Z"
   },
   "pulls": [
+    {
+      "id": 326,
+      "name": "grumpig",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/326.png",
+      "types": [
+        "psychic"
+      ],
+      "totalStats": 470,
+      "grade": "R",
+      "pulledAt": "2026-12-24T00:22:03.517Z"
+    },
     {
       "id": 723,
       "name": "dartrix",
@@ -120,18 +130,6 @@
       "totalStats": 505,
       "grade": "SR",
       "pulledAt": "2026-12-21T17:47:15.955Z"
-    },
-    {
-      "id": 444,
-      "name": "gabite",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/444.png",
-      "types": [
-        "dragon",
-        "ground"
-      ],
-      "totalStats": 410,
-      "grade": "R",
-      "pulledAt": "2026-12-21T07:54:05.166Z"
     }
   ],
   "pokemon": {
@@ -1928,10 +1926,10 @@
       "totalStats": 470,
       "grade": "R",
       "pulledAt": "2026-10-08T23:42:34.686Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-08T23:42:34.686Z",
-      "lastPulledAt": "2026-10-08T23:42:34.686Z"
+      "lastPulledAt": "2026-12-24T00:22:03.517Z"
     },
     "327": {
       "id": 327,
