@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 437,
-  "updatedAt": "2026-12-24T14:23:43.503Z",
+  "totalPulls": 438,
+  "updatedAt": "2026-12-24T20:10:45.026Z",
   "lastPull": {
-    "id": 229,
-    "name": "houndoom",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/229.png",
+    "id": 20,
+    "name": "raticate",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/20.png",
     "types": [
-      "dark",
-      "fire"
+      "normal"
     ],
-    "totalStats": 500,
-    "grade": "SR",
-    "pulledAt": "2026-12-24T14:23:43.503Z"
+    "totalStats": 413,
+    "grade": "R",
+    "pulledAt": "2026-12-24T20:10:45.026Z"
   },
   "pulls": [
+    {
+      "id": 20,
+      "name": "raticate",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/20.png",
+      "types": [
+        "normal"
+      ],
+      "totalStats": 413,
+      "grade": "R",
+      "pulledAt": "2026-12-24T20:10:45.026Z"
+    },
     {
       "id": 229,
       "name": "houndoom",
@@ -119,18 +129,6 @@
       "totalStats": 480,
       "grade": "R",
       "pulledAt": "2026-12-22T14:31:09.395Z"
-    },
-    {
-      "id": 723,
-      "name": "dartrix",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/723.png",
-      "types": [
-        "grass",
-        "flying"
-      ],
-      "totalStats": 420,
-      "grade": "R",
-      "pulledAt": "2026-12-22T06:26:38.027Z"
     }
   ],
   "pokemon": {
@@ -223,10 +221,10 @@
       "totalStats": 413,
       "grade": "R",
       "pulledAt": "2026-09-24T01:26:06.648Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-24T01:26:06.648Z",
-      "lastPulledAt": "2026-09-24T01:26:06.648Z"
+      "lastPulledAt": "2026-12-24T20:10:45.026Z"
     },
     "22": {
       "id": 22,
