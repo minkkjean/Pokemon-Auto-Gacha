@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 435,
-  "updatedAt": "2026-12-24T00:22:03.517Z",
+  "totalPulls": 436,
+  "updatedAt": "2026-12-24T06:37:00.188Z",
   "lastPull": {
-    "id": 326,
-    "name": "grumpig",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/326.png",
+    "id": 915,
+    "name": "lechonk",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/915.png",
     "types": [
-      "psychic"
+      "normal"
     ],
-    "totalStats": 470,
-    "grade": "R",
-    "pulledAt": "2026-12-24T00:22:03.517Z"
+    "totalStats": 254,
+    "grade": "N",
+    "pulledAt": "2026-12-24T06:37:00.188Z"
   },
   "pulls": [
+    {
+      "id": 915,
+      "name": "lechonk",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/915.png",
+      "types": [
+        "normal"
+      ],
+      "totalStats": 254,
+      "grade": "N",
+      "pulledAt": "2026-12-24T06:37:00.188Z"
+    },
     {
       "id": 326,
       "name": "grumpig",
@@ -118,18 +129,6 @@
       "totalStats": 305,
       "grade": "N",
       "pulledAt": "2026-12-21T23:50:34.597Z"
-    },
-    {
-      "id": 880,
-      "name": "dracozolt",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/880.png",
-      "types": [
-        "electric",
-        "dragon"
-      ],
-      "totalStats": 505,
-      "grade": "SR",
-      "pulledAt": "2026-12-21T17:47:15.955Z"
     }
   ],
   "pokemon": {
@@ -5017,6 +5016,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-21T11:37:37.720Z",
       "lastPulledAt": "2026-10-21T11:37:37.720Z"
+    },
+    "915": {
+      "id": 915,
+      "name": "lechonk",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/915.png",
+      "types": [
+        "normal"
+      ],
+      "totalStats": 254,
+      "grade": "N",
+      "pulledAt": "2026-12-24T06:37:00.188Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-24T06:37:00.188Z",
+      "lastPulledAt": "2026-12-24T06:37:00.188Z"
     },
     "916": {
       "id": 916,
