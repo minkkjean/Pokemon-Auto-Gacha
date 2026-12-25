@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 441,
-  "updatedAt": "2026-12-25T14:38:23.150Z",
+  "totalPulls": 442,
+  "updatedAt": "2026-12-25T20:12:05.753Z",
   "lastPull": {
-    "id": 788,
-    "name": "tapu-fini",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/788.png",
+    "id": 496,
+    "name": "servine",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/496.png",
     "types": [
-      "water",
-      "fairy"
+      "grass"
     ],
-    "totalStats": 570,
-    "grade": "SR",
-    "pulledAt": "2026-12-25T14:38:23.150Z"
+    "totalStats": 413,
+    "grade": "R",
+    "pulledAt": "2026-12-25T20:12:05.753Z"
   },
   "pulls": [
+    {
+      "id": 496,
+      "name": "servine",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/496.png",
+      "types": [
+        "grass"
+      ],
+      "totalStats": 413,
+      "grade": "R",
+      "pulledAt": "2026-12-25T20:12:05.753Z"
+    },
     {
       "id": 788,
       "name": "tapu-fini",
@@ -118,18 +128,6 @@
       "totalStats": 377,
       "grade": "N",
       "pulledAt": "2026-12-23T14:23:55.322Z"
-    },
-    {
-      "id": 344,
-      "name": "claydol",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/344.png",
-      "types": [
-        "ground",
-        "psychic"
-      ],
-      "totalStats": 500,
-      "grade": "SR",
-      "pulledAt": "2026-12-23T06:38:55.911Z"
     }
   ],
   "pokemon": {
@@ -2969,10 +2967,10 @@
       "totalStats": 413,
       "grade": "R",
       "pulledAt": "2026-12-06T10:11:23.473Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-12-06T10:11:23.473Z",
-      "lastPulledAt": "2026-12-06T10:11:23.473Z"
+      "lastPulledAt": "2026-12-25T20:12:05.753Z"
     },
     "498": {
       "id": 498,
