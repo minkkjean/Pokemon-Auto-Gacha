@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 440,
-  "updatedAt": "2026-12-25T06:50:51.080Z",
+  "totalPulls": 441,
+  "updatedAt": "2026-12-25T14:38:23.150Z",
   "lastPull": {
-    "id": 982,
-    "name": "dudunsparce-two-segment",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/982.png",
+    "id": 788,
+    "name": "tapu-fini",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/788.png",
     "types": [
-      "normal"
+      "water",
+      "fairy"
     ],
-    "totalStats": 520,
+    "totalStats": 570,
     "grade": "SR",
-    "pulledAt": "2026-12-25T06:50:51.080Z"
+    "pulledAt": "2026-12-25T14:38:23.150Z"
   },
   "pulls": [
+    {
+      "id": 788,
+      "name": "tapu-fini",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/788.png",
+      "types": [
+        "water",
+        "fairy"
+      ],
+      "totalStats": 570,
+      "grade": "SR",
+      "pulledAt": "2026-12-25T14:38:23.150Z"
+    },
     {
       "id": 982,
       "name": "dudunsparce-two-segment",
@@ -117,17 +130,6 @@
       "totalStats": 500,
       "grade": "SR",
       "pulledAt": "2026-12-23T06:38:55.911Z"
-    },
-    {
-      "id": 550,
-      "name": "basculin-red-striped",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/550.png",
-      "types": [
-        "water"
-      ],
-      "totalStats": 460,
-      "grade": "R",
-      "pulledAt": "2026-12-23T00:45:54.631Z"
     }
   ],
   "pokemon": {
@@ -4380,6 +4382,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-29T07:58:41.560Z",
       "lastPulledAt": "2026-11-29T07:58:41.560Z"
+    },
+    "788": {
+      "id": 788,
+      "name": "tapu-fini",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/788.png",
+      "types": [
+        "water",
+        "fairy"
+      ],
+      "totalStats": 570,
+      "grade": "SR",
+      "pulledAt": "2026-12-25T14:38:23.150Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-25T14:38:23.150Z",
+      "lastPulledAt": "2026-12-25T14:38:23.150Z"
     },
     "789": {
       "id": 789,
