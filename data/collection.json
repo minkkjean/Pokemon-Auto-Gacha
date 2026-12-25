@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 438,
-  "updatedAt": "2026-12-24T20:10:45.026Z",
+  "totalPulls": 439,
+  "updatedAt": "2026-12-25T00:23:09.990Z",
   "lastPull": {
-    "id": 20,
-    "name": "raticate",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/20.png",
+    "id": 177,
+    "name": "natu",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/177.png",
     "types": [
-      "normal"
+      "psychic",
+      "flying"
     ],
-    "totalStats": 413,
-    "grade": "R",
-    "pulledAt": "2026-12-24T20:10:45.026Z"
+    "totalStats": 320,
+    "grade": "N",
+    "pulledAt": "2026-12-25T00:23:09.990Z"
   },
   "pulls": [
+    {
+      "id": 177,
+      "name": "natu",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/177.png",
+      "types": [
+        "psychic",
+        "flying"
+      ],
+      "totalStats": 320,
+      "grade": "N",
+      "pulledAt": "2026-12-25T00:23:09.990Z"
+    },
     {
       "id": 20,
       "name": "raticate",
@@ -117,18 +130,6 @@
       "totalStats": 505,
       "grade": "SR",
       "pulledAt": "2026-12-22T20:32:55.533Z"
-    },
-    {
-      "id": 478,
-      "name": "froslass",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/478.png",
-      "types": [
-        "ice",
-        "ghost"
-      ],
-      "totalStats": 480,
-      "grade": "R",
-      "pulledAt": "2026-12-22T14:31:09.395Z"
     }
   ],
   "pokemon": {
@@ -1057,10 +1058,10 @@
       "totalStats": 320,
       "grade": "N",
       "pulledAt": "2026-10-03T23:43:21.883Z",
-      "count": 2,
+      "count": 3,
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-03T23:43:21.883Z",
-      "lastPulledAt": "2026-12-07T09:05:15.111Z"
+      "lastPulledAt": "2026-12-25T00:23:09.990Z"
     },
     "179": {
       "id": 179,
