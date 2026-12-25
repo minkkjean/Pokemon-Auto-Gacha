@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 439,
-  "updatedAt": "2026-12-25T00:23:09.990Z",
+  "totalPulls": 440,
+  "updatedAt": "2026-12-25T06:50:51.080Z",
   "lastPull": {
-    "id": 177,
-    "name": "natu",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/177.png",
+    "id": 982,
+    "name": "dudunsparce-two-segment",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/982.png",
     "types": [
-      "psychic",
-      "flying"
+      "normal"
     ],
-    "totalStats": 320,
-    "grade": "N",
-    "pulledAt": "2026-12-25T00:23:09.990Z"
+    "totalStats": 520,
+    "grade": "SR",
+    "pulledAt": "2026-12-25T06:50:51.080Z"
   },
   "pulls": [
+    {
+      "id": 982,
+      "name": "dudunsparce-two-segment",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/982.png",
+      "types": [
+        "normal"
+      ],
+      "totalStats": 520,
+      "grade": "SR",
+      "pulledAt": "2026-12-25T06:50:51.080Z"
+    },
     {
       "id": 177,
       "name": "natu",
@@ -118,18 +128,6 @@
       "totalStats": 460,
       "grade": "R",
       "pulledAt": "2026-12-23T00:45:54.631Z"
-    },
-    {
-      "id": 34,
-      "name": "nidoking",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/34.png",
-      "types": [
-        "poison",
-        "ground"
-      ],
-      "totalStats": 505,
-      "grade": "SR",
-      "pulledAt": "2026-12-22T20:32:55.533Z"
     }
   ],
   "pokemon": {
@@ -5530,6 +5528,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-19T00:30:43.906Z",
       "lastPulledAt": "2026-10-19T00:30:43.906Z"
+    },
+    "982": {
+      "id": 982,
+      "name": "dudunsparce-two-segment",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/982.png",
+      "types": [
+        "normal"
+      ],
+      "totalStats": 520,
+      "grade": "SR",
+      "pulledAt": "2026-12-25T06:50:51.080Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-25T06:50:51.080Z",
+      "lastPulledAt": "2026-12-25T06:50:51.080Z"
     },
     "983": {
       "id": 983,
