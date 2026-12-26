@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 446,
-  "updatedAt": "2026-12-26T18:23:15.774Z",
+  "totalPulls": 447,
+  "updatedAt": "2026-12-26T22:18:39.669Z",
   "lastPull": {
-    "id": 566,
-    "name": "archen",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/566.png",
+    "id": 516,
+    "name": "simipour",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/516.png",
     "types": [
-      "rock",
-      "flying"
+      "water"
     ],
-    "totalStats": 401,
+    "totalStats": 498,
     "grade": "R",
-    "pulledAt": "2026-12-26T18:23:15.774Z"
+    "pulledAt": "2026-12-26T22:18:39.669Z"
   },
   "pulls": [
+    {
+      "id": 516,
+      "name": "simipour",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/516.png",
+      "types": [
+        "water"
+      ],
+      "totalStats": 498,
+      "grade": "R",
+      "pulledAt": "2026-12-26T22:18:39.669Z"
+    },
     {
       "id": 566,
       "name": "archen",
@@ -119,18 +129,6 @@
       "totalStats": 413,
       "grade": "R",
       "pulledAt": "2026-12-24T20:10:45.026Z"
-    },
-    {
-      "id": 229,
-      "name": "houndoom",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/229.png",
-      "types": [
-        "dark",
-        "fire"
-      ],
-      "totalStats": 500,
-      "grade": "SR",
-      "pulledAt": "2026-12-24T14:23:43.503Z"
     }
   ],
   "pokemon": {
@@ -3035,6 +3033,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-20T19:00:05.566Z",
       "lastPulledAt": "2026-09-20T19:00:05.566Z"
+    },
+    "516": {
+      "id": 516,
+      "name": "simipour",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/516.png",
+      "types": [
+        "water"
+      ],
+      "totalStats": 498,
+      "grade": "R",
+      "pulledAt": "2026-12-26T22:18:39.669Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-26T22:18:39.669Z",
+      "lastPulledAt": "2026-12-26T22:18:39.669Z"
     },
     "517": {
       "id": 517,
