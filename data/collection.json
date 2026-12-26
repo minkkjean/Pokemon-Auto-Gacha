@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 443,
-  "updatedAt": "2026-12-26T00:16:30.026Z",
+  "totalPulls": 444,
+  "updatedAt": "2026-12-26T06:18:36.987Z",
   "lastPull": {
-    "id": 923,
-    "name": "pawmot",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/923.png",
+    "id": 566,
+    "name": "archen",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/566.png",
     "types": [
-      "electric",
-      "fighting"
+      "rock",
+      "flying"
     ],
-    "totalStats": 490,
+    "totalStats": 401,
     "grade": "R",
-    "pulledAt": "2026-12-26T00:16:30.026Z"
+    "pulledAt": "2026-12-26T06:18:36.987Z"
   },
   "pulls": [
+    {
+      "id": 566,
+      "name": "archen",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/566.png",
+      "types": [
+        "rock",
+        "flying"
+      ],
+      "totalStats": 401,
+      "grade": "R",
+      "pulledAt": "2026-12-26T06:18:36.987Z"
+    },
     {
       "id": 923,
       "name": "pawmot",
@@ -117,18 +129,6 @@
       "totalStats": 470,
       "grade": "R",
       "pulledAt": "2026-12-24T00:22:03.517Z"
-    },
-    {
-      "id": 723,
-      "name": "dartrix",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/723.png",
-      "types": [
-        "grass",
-        "flying"
-      ],
-      "totalStats": 420,
-      "grade": "R",
-      "pulledAt": "2026-12-23T20:07:36.725Z"
     }
   ],
   "pokemon": {
@@ -3295,6 +3295,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-17T01:16:32.832Z",
       "lastPulledAt": "2026-12-19T23:33:07.079Z"
+    },
+    "566": {
+      "id": 566,
+      "name": "archen",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/566.png",
+      "types": [
+        "rock",
+        "flying"
+      ],
+      "totalStats": 401,
+      "grade": "R",
+      "pulledAt": "2026-12-26T06:18:36.987Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-26T06:18:36.987Z",
+      "lastPulledAt": "2026-12-26T06:18:36.987Z"
     },
     "569": {
       "id": 569,
