@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 449,
-  "updatedAt": "2026-12-27T07:51:35.561Z",
+  "totalPulls": 450,
+  "updatedAt": "2026-12-27T15:14:29.913Z",
   "lastPull": {
-    "id": 1012,
-    "name": "poltchageist",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1012.png",
+    "id": 224,
+    "name": "octillery",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/224.png",
     "types": [
-      "grass",
-      "ghost"
+      "water"
     ],
-    "totalStats": 308,
-    "grade": "N",
-    "pulledAt": "2026-12-27T07:51:35.561Z"
+    "totalStats": 480,
+    "grade": "R",
+    "pulledAt": "2026-12-27T15:14:29.913Z"
   },
   "pulls": [
+    {
+      "id": 224,
+      "name": "octillery",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/224.png",
+      "types": [
+        "water"
+      ],
+      "totalStats": 480,
+      "grade": "R",
+      "pulledAt": "2026-12-27T15:14:29.913Z"
+    },
     {
       "id": 1012,
       "name": "poltchageist",
@@ -120,17 +130,6 @@
       "totalStats": 570,
       "grade": "SR",
       "pulledAt": "2026-12-25T14:38:23.150Z"
-    },
-    {
-      "id": 982,
-      "name": "dudunsparce-two-segment",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/982.png",
-      "types": [
-        "normal"
-      ],
-      "totalStats": 520,
-      "grade": "SR",
-      "pulledAt": "2026-12-25T06:50:51.080Z"
     }
   ],
   "pokemon": {
@@ -1370,10 +1369,10 @@
       "totalStats": 480,
       "grade": "R",
       "pulledAt": "2026-10-01T13:20:59.669Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-01T13:20:59.669Z",
-      "lastPulledAt": "2026-10-01T13:20:59.669Z"
+      "lastPulledAt": "2026-12-27T15:14:29.913Z"
     },
     "225": {
       "id": 225,
