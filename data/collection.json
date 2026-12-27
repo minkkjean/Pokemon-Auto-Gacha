@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 450,
-  "updatedAt": "2026-12-27T15:14:29.913Z",
+  "totalPulls": 451,
+  "updatedAt": "2026-12-27T19:53:30.821Z",
   "lastPull": {
-    "id": 224,
-    "name": "octillery",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/224.png",
+    "id": 50,
+    "name": "diglett",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/50.png",
     "types": [
-      "water"
+      "ground"
     ],
-    "totalStats": 480,
-    "grade": "R",
-    "pulledAt": "2026-12-27T15:14:29.913Z"
+    "totalStats": 265,
+    "grade": "N",
+    "pulledAt": "2026-12-27T19:53:30.821Z"
   },
   "pulls": [
+    {
+      "id": 50,
+      "name": "diglett",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/50.png",
+      "types": [
+        "ground"
+      ],
+      "totalStats": 265,
+      "grade": "N",
+      "pulledAt": "2026-12-27T19:53:30.821Z"
+    },
     {
       "id": 224,
       "name": "octillery",
@@ -118,18 +129,6 @@
       "totalStats": 413,
       "grade": "R",
       "pulledAt": "2026-12-25T20:12:05.753Z"
-    },
-    {
-      "id": 788,
-      "name": "tapu-fini",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/788.png",
-      "types": [
-        "water",
-        "fairy"
-      ],
-      "totalStats": 570,
-      "grade": "SR",
-      "pulledAt": "2026-12-25T14:38:23.150Z"
     }
   ],
   "pokemon": {
@@ -413,6 +412,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-10T18:26:26.001Z",
       "lastPulledAt": "2026-10-10T18:26:26.001Z"
+    },
+    "50": {
+      "id": 50,
+      "name": "diglett",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/50.png",
+      "types": [
+        "ground"
+      ],
+      "totalStats": 265,
+      "grade": "N",
+      "pulledAt": "2026-12-27T19:53:30.821Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-27T19:53:30.821Z",
+      "lastPulledAt": "2026-12-27T19:53:30.821Z"
     },
     "52": {
       "id": 52,
