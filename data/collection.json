@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 454,
-  "updatedAt": "2026-12-28T12:15:56.106Z",
+  "totalPulls": 455,
+  "updatedAt": "2026-12-28T22:45:41.268Z",
   "lastPull": {
-    "id": 675,
-    "name": "pangoro",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/675.png",
+    "id": 261,
+    "name": "poochyena",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/261.png",
     "types": [
-      "fighting",
       "dark"
     ],
-    "totalStats": 495,
-    "grade": "R",
-    "pulledAt": "2026-12-28T12:15:56.106Z"
+    "totalStats": 220,
+    "grade": "N",
+    "pulledAt": "2026-12-28T22:45:41.268Z"
   },
   "pulls": [
+    {
+      "id": 261,
+      "name": "poochyena",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/261.png",
+      "types": [
+        "dark"
+      ],
+      "totalStats": 220,
+      "grade": "N",
+      "pulledAt": "2026-12-28T22:45:41.268Z"
+    },
     {
       "id": 675,
       "name": "pangoro",
@@ -118,18 +128,6 @@
       "totalStats": 401,
       "grade": "R",
       "pulledAt": "2026-12-26T18:23:15.774Z"
-    },
-    {
-      "id": 691,
-      "name": "dragalge",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/691.png",
-      "types": [
-        "poison",
-        "dragon"
-      ],
-      "totalStats": 494,
-      "grade": "R",
-      "pulledAt": "2026-12-26T13:30:30.136Z"
     }
   ],
   "pokemon": {
@@ -1591,6 +1589,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-12-18T19:05:05.446Z",
       "lastPulledAt": "2026-12-18T19:05:05.446Z"
+    },
+    "261": {
+      "id": 261,
+      "name": "poochyena",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/261.png",
+      "types": [
+        "dark"
+      ],
+      "totalStats": 220,
+      "grade": "N",
+      "pulledAt": "2026-12-28T22:45:41.268Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-28T22:45:41.268Z",
+      "lastPulledAt": "2026-12-28T22:45:41.268Z"
     },
     "262": {
       "id": 262,
