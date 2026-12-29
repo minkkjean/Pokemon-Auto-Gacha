@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 456,
-  "updatedAt": "2026-12-29T04:27:40.101Z",
+  "totalPulls": 457,
+  "updatedAt": "2026-12-29T12:58:55.175Z",
   "lastPull": {
-    "id": 643,
-    "name": "reshiram",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/643.png",
+    "id": 277,
+    "name": "swellow",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/277.png",
     "types": [
-      "dragon",
-      "fire"
+      "normal",
+      "flying"
     ],
-    "totalStats": 680,
-    "grade": "SSR",
-    "pulledAt": "2026-12-29T04:27:40.101Z"
+    "totalStats": 455,
+    "grade": "R",
+    "pulledAt": "2026-12-29T12:58:55.175Z"
   },
   "pulls": [
+    {
+      "id": 277,
+      "name": "swellow",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/277.png",
+      "types": [
+        "normal",
+        "flying"
+      ],
+      "totalStats": 455,
+      "grade": "R",
+      "pulledAt": "2026-12-29T12:58:55.175Z"
+    },
     {
       "id": 643,
       "name": "reshiram",
@@ -118,17 +130,6 @@
       "totalStats": 530,
       "grade": "SR",
       "pulledAt": "2026-12-27T01:44:26.559Z"
-    },
-    {
-      "id": 516,
-      "name": "simipour",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/516.png",
-      "types": [
-        "water"
-      ],
-      "totalStats": 498,
-      "grade": "R",
-      "pulledAt": "2026-12-26T22:18:39.669Z"
     }
   ],
   "pokemon": {
@@ -1667,6 +1668,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-16T01:47:10.843Z",
       "lastPulledAt": "2026-11-28T19:07:31.333Z"
+    },
+    "277": {
+      "id": 277,
+      "name": "swellow",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/277.png",
+      "types": [
+        "normal",
+        "flying"
+      ],
+      "totalStats": 455,
+      "grade": "R",
+      "pulledAt": "2026-12-29T12:58:55.175Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-29T12:58:55.175Z",
+      "lastPulledAt": "2026-12-29T12:58:55.175Z"
     },
     "278": {
       "id": 278,
