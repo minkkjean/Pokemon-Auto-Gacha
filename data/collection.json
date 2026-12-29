@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 455,
-  "updatedAt": "2026-12-28T22:45:41.268Z",
+  "totalPulls": 456,
+  "updatedAt": "2026-12-29T04:27:40.101Z",
   "lastPull": {
-    "id": 261,
-    "name": "poochyena",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/261.png",
+    "id": 643,
+    "name": "reshiram",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/643.png",
     "types": [
-      "dark"
+      "dragon",
+      "fire"
     ],
-    "totalStats": 220,
-    "grade": "N",
-    "pulledAt": "2026-12-28T22:45:41.268Z"
+    "totalStats": 680,
+    "grade": "SSR",
+    "pulledAt": "2026-12-29T04:27:40.101Z"
   },
   "pulls": [
+    {
+      "id": 643,
+      "name": "reshiram",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/643.png",
+      "types": [
+        "dragon",
+        "fire"
+      ],
+      "totalStats": 680,
+      "grade": "SSR",
+      "pulledAt": "2026-12-29T04:27:40.101Z"
+    },
     {
       "id": 261,
       "name": "poochyena",
@@ -116,18 +129,6 @@
       "totalStats": 498,
       "grade": "R",
       "pulledAt": "2026-12-26T22:18:39.669Z"
-    },
-    {
-      "id": 566,
-      "name": "archen",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/566.png",
-      "types": [
-        "rock",
-        "flying"
-      ],
-      "totalStats": 401,
-      "grade": "R",
-      "pulledAt": "2026-12-26T18:23:15.774Z"
     }
   ],
   "pokemon": {
@@ -3632,6 +3633,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-11T13:56:30.596Z",
       "lastPulledAt": "2026-10-11T13:56:30.596Z"
+    },
+    "643": {
+      "id": 643,
+      "name": "reshiram",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/643.png",
+      "types": [
+        "dragon",
+        "fire"
+      ],
+      "totalStats": 680,
+      "grade": "SSR",
+      "pulledAt": "2026-12-29T04:27:40.101Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-29T04:27:40.101Z",
+      "lastPulledAt": "2026-12-29T04:27:40.101Z"
     },
     "644": {
       "id": 644,
