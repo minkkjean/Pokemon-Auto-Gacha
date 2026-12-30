@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 460,
-  "updatedAt": "2026-12-30T08:43:40.369Z",
+  "totalPulls": 461,
+  "updatedAt": "2026-12-30T19:07:16.429Z",
   "lastPull": {
-    "id": 20,
-    "name": "raticate",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/20.png",
+    "id": 771,
+    "name": "pyukumuku",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/771.png",
     "types": [
-      "normal"
+      "water"
     ],
-    "totalStats": 413,
+    "totalStats": 410,
     "grade": "R",
-    "pulledAt": "2026-12-30T08:43:40.369Z"
+    "pulledAt": "2026-12-30T19:07:16.429Z"
   },
   "pulls": [
+    {
+      "id": 771,
+      "name": "pyukumuku",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/771.png",
+      "types": [
+        "water"
+      ],
+      "totalStats": 410,
+      "grade": "R",
+      "pulledAt": "2026-12-30T19:07:16.429Z"
+    },
     {
       "id": 20,
       "name": "raticate",
@@ -116,17 +127,6 @@
       "totalStats": 436,
       "grade": "R",
       "pulledAt": "2026-12-27T23:39:27.698Z"
-    },
-    {
-      "id": 50,
-      "name": "diglett",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/50.png",
-      "types": [
-        "ground"
-      ],
-      "totalStats": 265,
-      "grade": "N",
-      "pulledAt": "2026-12-27T19:53:30.821Z"
     }
   ],
   "pokemon": {
@@ -4467,10 +4467,10 @@
       "totalStats": 410,
       "grade": "R",
       "pulledAt": "2026-09-24T23:34:17.583Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-24T23:34:17.583Z",
-      "lastPulledAt": "2026-09-24T23:34:17.583Z"
+      "lastPulledAt": "2026-12-30T19:07:16.429Z"
     },
     "773": {
       "id": 773,
