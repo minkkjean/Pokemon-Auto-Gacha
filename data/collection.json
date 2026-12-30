@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 458,
-  "updatedAt": "2026-12-29T20:44:00.703Z",
+  "totalPulls": 459,
+  "updatedAt": "2026-12-30T01:42:13.783Z",
   "lastPull": {
-    "id": 497,
-    "name": "serperior",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/497.png",
+    "id": 418,
+    "name": "buizel",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/418.png",
     "types": [
-      "grass"
+      "water"
     ],
-    "totalStats": 528,
-    "grade": "SR",
-    "pulledAt": "2026-12-29T20:44:00.703Z"
+    "totalStats": 330,
+    "grade": "N",
+    "pulledAt": "2026-12-30T01:42:13.783Z"
   },
   "pulls": [
+    {
+      "id": 418,
+      "name": "buizel",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/418.png",
+      "types": [
+        "water"
+      ],
+      "totalStats": 330,
+      "grade": "N",
+      "pulledAt": "2026-12-30T01:42:13.783Z"
+    },
     {
       "id": 497,
       "name": "serperior",
@@ -116,18 +127,6 @@
       "totalStats": 480,
       "grade": "R",
       "pulledAt": "2026-12-27T15:14:29.913Z"
-    },
-    {
-      "id": 1012,
-      "name": "poltchageist",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1012.png",
-      "types": [
-        "grass",
-        "ghost"
-      ],
-      "totalStats": 308,
-      "grade": "N",
-      "pulledAt": "2026-12-27T07:51:35.561Z"
     }
   ],
   "pokemon": {
@@ -2594,6 +2593,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-23T07:28:11.762Z",
       "lastPulledAt": "2026-10-23T07:28:11.762Z"
+    },
+    "418": {
+      "id": 418,
+      "name": "buizel",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/418.png",
+      "types": [
+        "water"
+      ],
+      "totalStats": 330,
+      "grade": "N",
+      "pulledAt": "2026-12-30T01:42:13.783Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-30T01:42:13.783Z",
+      "lastPulledAt": "2026-12-30T01:42:13.783Z"
     },
     "421": {
       "id": 421,
