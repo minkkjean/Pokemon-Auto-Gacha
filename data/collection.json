@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 465,
-  "updatedAt": "2026-12-31T18:16:47.863Z",
+  "totalPulls": 466,
+  "updatedAt": "2026-12-31T23:45:27.014Z",
   "lastPull": {
-    "id": 154,
-    "name": "meganium",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/154.png",
+    "id": 742,
+    "name": "cutiefly",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/742.png",
     "types": [
-      "grass"
+      "bug",
+      "fairy"
     ],
-    "totalStats": 525,
-    "grade": "SR",
-    "pulledAt": "2026-12-31T18:16:47.863Z"
+    "totalStats": 304,
+    "grade": "N",
+    "pulledAt": "2026-12-31T23:45:27.014Z"
   },
   "pulls": [
+    {
+      "id": 742,
+      "name": "cutiefly",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/742.png",
+      "types": [
+        "bug",
+        "fairy"
+      ],
+      "totalStats": 304,
+      "grade": "N",
+      "pulledAt": "2026-12-31T23:45:27.014Z"
+    },
     {
       "id": 154,
       "name": "meganium",
@@ -114,18 +127,6 @@
       "totalStats": 455,
       "grade": "R",
       "pulledAt": "2026-12-29T12:58:55.175Z"
-    },
-    {
-      "id": 643,
-      "name": "reshiram",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/643.png",
-      "types": [
-        "dragon",
-        "fire"
-      ],
-      "totalStats": 680,
-      "grade": "SSR",
-      "pulledAt": "2026-12-29T04:27:40.101Z"
     }
   ],
   "pokemon": {
@@ -4349,6 +4350,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-19T23:39:30.355Z",
       "lastPulledAt": "2026-09-19T23:39:30.355Z"
+    },
+    "742": {
+      "id": 742,
+      "name": "cutiefly",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/742.png",
+      "types": [
+        "bug",
+        "fairy"
+      ],
+      "totalStats": 304,
+      "grade": "N",
+      "pulledAt": "2026-12-31T23:45:27.014Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-31T23:45:27.014Z",
+      "lastPulledAt": "2026-12-31T23:45:27.014Z"
     },
     "744": {
       "id": 744,
