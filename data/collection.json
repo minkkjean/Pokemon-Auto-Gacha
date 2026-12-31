@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 464,
-  "updatedAt": "2026-12-31T10:45:58.932Z",
+  "totalPulls": 465,
+  "updatedAt": "2026-12-31T18:16:47.863Z",
   "lastPull": {
-    "id": 822,
-    "name": "corvisquire",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/822.png",
+    "id": 154,
+    "name": "meganium",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/154.png",
     "types": [
-      "flying"
+      "grass"
     ],
-    "totalStats": 365,
-    "grade": "N",
-    "pulledAt": "2026-12-31T10:45:58.932Z"
+    "totalStats": 525,
+    "grade": "SR",
+    "pulledAt": "2026-12-31T18:16:47.863Z"
   },
   "pulls": [
+    {
+      "id": 154,
+      "name": "meganium",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/154.png",
+      "types": [
+        "grass"
+      ],
+      "totalStats": 525,
+      "grade": "SR",
+      "pulledAt": "2026-12-31T18:16:47.863Z"
+    },
     {
       "id": 822,
       "name": "corvisquire",
@@ -115,17 +126,6 @@
       "totalStats": 680,
       "grade": "SSR",
       "pulledAt": "2026-12-29T04:27:40.101Z"
-    },
-    {
-      "id": 261,
-      "name": "poochyena",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/261.png",
-      "types": [
-        "dark"
-      ],
-      "totalStats": 220,
-      "grade": "N",
-      "pulledAt": "2026-12-28T22:45:41.268Z"
     }
   ],
   "pokemon": {
@@ -996,6 +996,21 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-09-18T17:52:40.778Z",
       "lastPulledAt": "2026-09-18T17:52:40.778Z"
+    },
+    "154": {
+      "id": 154,
+      "name": "meganium",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/154.png",
+      "types": [
+        "grass"
+      ],
+      "totalStats": 525,
+      "grade": "SR",
+      "pulledAt": "2026-12-31T18:16:47.863Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2026-12-31T18:16:47.863Z",
+      "lastPulledAt": "2026-12-31T18:16:47.863Z"
     },
     "160": {
       "id": 160,
