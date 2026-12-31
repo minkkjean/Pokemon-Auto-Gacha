@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 462,
-  "updatedAt": "2026-12-30T22:31:09.103Z",
+  "totalPulls": 463,
+  "updatedAt": "2026-12-31T03:04:43.688Z",
   "lastPull": {
-    "id": 472,
-    "name": "gliscor",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/472.png",
+    "id": 136,
+    "name": "flareon",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/136.png",
     "types": [
-      "ground",
-      "flying"
+      "fire"
     ],
-    "totalStats": 510,
+    "totalStats": 525,
     "grade": "SR",
-    "pulledAt": "2026-12-30T22:31:09.103Z"
+    "pulledAt": "2026-12-31T03:04:43.688Z"
   },
   "pulls": [
+    {
+      "id": 136,
+      "name": "flareon",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/136.png",
+      "types": [
+        "fire"
+      ],
+      "totalStats": 525,
+      "grade": "SR",
+      "pulledAt": "2026-12-31T03:04:43.688Z"
+    },
     {
       "id": 472,
       "name": "gliscor",
@@ -117,17 +127,6 @@
       "totalStats": 495,
       "grade": "R",
       "pulledAt": "2026-12-28T12:15:56.106Z"
-    },
-    {
-      "id": 128,
-      "name": "tauros",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/128.png",
-      "types": [
-        "normal"
-      ],
-      "totalStats": 490,
-      "grade": "R",
-      "pulledAt": "2026-12-28T03:22:40.430Z"
     }
   ],
   "pokemon": {
@@ -886,10 +885,10 @@
       "totalStats": 525,
       "grade": "SR",
       "pulledAt": "2026-10-30T14:28:28.007Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-30T14:28:28.007Z",
-      "lastPulledAt": "2026-10-30T14:28:28.007Z"
+      "lastPulledAt": "2026-12-31T03:04:43.688Z"
     },
     "139": {
       "id": 139,
