@@ -1,20 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 467,
-  "updatedAt": "2027-01-01T04:07:30.886Z",
+  "totalPulls": 468,
+  "updatedAt": "2027-01-01T12:49:35.344Z",
   "lastPull": {
-    "id": 949,
-    "name": "toedscruel",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/949.png",
+    "id": 762,
+    "name": "steenee",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/762.png",
     "types": [
-      "ground",
       "grass"
     ],
-    "totalStats": 515,
-    "grade": "SR",
-    "pulledAt": "2027-01-01T04:07:30.886Z"
+    "totalStats": 290,
+    "grade": "N",
+    "pulledAt": "2027-01-01T12:49:35.344Z"
   },
   "pulls": [
+    {
+      "id": 762,
+      "name": "steenee",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/762.png",
+      "types": [
+        "grass"
+      ],
+      "totalStats": 290,
+      "grade": "N",
+      "pulledAt": "2027-01-01T12:49:35.344Z"
+    },
     {
       "id": 949,
       "name": "toedscruel",
@@ -116,17 +126,6 @@
       "totalStats": 330,
       "grade": "N",
       "pulledAt": "2026-12-30T01:42:13.783Z"
-    },
-    {
-      "id": 497,
-      "name": "serperior",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/497.png",
-      "types": [
-        "grass"
-      ],
-      "totalStats": 528,
-      "grade": "SR",
-      "pulledAt": "2026-12-29T20:44:00.703Z"
     }
   ],
   "pokemon": {
@@ -4453,10 +4452,10 @@
       "totalStats": 290,
       "grade": "N",
       "pulledAt": "2026-11-25T00:09:58.531Z",
-      "count": 1,
+      "count": 2,
       "fusionLevel": 0,
       "firstPulledAt": "2026-11-25T00:09:58.531Z",
-      "lastPulledAt": "2026-11-25T00:09:58.531Z"
+      "lastPulledAt": "2027-01-01T12:49:35.344Z"
     },
     "763": {
       "id": 763,
