@@ -1,20 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 466,
-  "updatedAt": "2026-12-31T23:45:27.014Z",
+  "totalPulls": 467,
+  "updatedAt": "2027-01-01T04:07:30.886Z",
   "lastPull": {
-    "id": 742,
-    "name": "cutiefly",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/742.png",
+    "id": 949,
+    "name": "toedscruel",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/949.png",
     "types": [
-      "bug",
-      "fairy"
+      "ground",
+      "grass"
     ],
-    "totalStats": 304,
-    "grade": "N",
-    "pulledAt": "2026-12-31T23:45:27.014Z"
+    "totalStats": 515,
+    "grade": "SR",
+    "pulledAt": "2027-01-01T04:07:30.886Z"
   },
   "pulls": [
+    {
+      "id": 949,
+      "name": "toedscruel",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/949.png",
+      "types": [
+        "ground",
+        "grass"
+      ],
+      "totalStats": 515,
+      "grade": "SR",
+      "pulledAt": "2027-01-01T04:07:30.886Z"
+    },
     {
       "id": 742,
       "name": "cutiefly",
@@ -115,18 +127,6 @@
       "totalStats": 528,
       "grade": "SR",
       "pulledAt": "2026-12-29T20:44:00.703Z"
-    },
-    {
-      "id": 277,
-      "name": "swellow",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/277.png",
-      "types": [
-        "normal",
-        "flying"
-      ],
-      "totalStats": 455,
-      "grade": "R",
-      "pulledAt": "2026-12-29T12:58:55.175Z"
     }
   ],
   "pokemon": {
@@ -5449,6 +5449,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-29T02:53:15.671Z",
       "lastPulledAt": "2026-10-29T02:53:15.671Z"
+    },
+    "949": {
+      "id": 949,
+      "name": "toedscruel",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/949.png",
+      "types": [
+        "ground",
+        "grass"
+      ],
+      "totalStats": 515,
+      "grade": "SR",
+      "pulledAt": "2027-01-01T04:07:30.886Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2027-01-01T04:07:30.886Z",
+      "lastPulledAt": "2027-01-01T04:07:30.886Z"
     },
     "950": {
       "id": 950,
