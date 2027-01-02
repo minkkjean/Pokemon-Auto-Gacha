@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "totalPulls": 470,
-  "updatedAt": "2027-01-02T01:42:30.843Z",
+  "totalPulls": 471,
+  "updatedAt": "2027-01-02T08:35:19.521Z",
   "lastPull": {
-    "id": 811,
-    "name": "thwackey",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/811.png",
+    "id": 695,
+    "name": "heliolisk",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/695.png",
     "types": [
-      "grass"
+      "electric",
+      "normal"
     ],
-    "totalStats": 420,
+    "totalStats": 481,
     "grade": "R",
-    "pulledAt": "2027-01-02T01:42:30.843Z"
+    "pulledAt": "2027-01-02T08:35:19.521Z"
   },
   "pulls": [
+    {
+      "id": 695,
+      "name": "heliolisk",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/695.png",
+      "types": [
+        "electric",
+        "normal"
+      ],
+      "totalStats": 481,
+      "grade": "R",
+      "pulledAt": "2027-01-02T08:35:19.521Z"
+    },
     {
       "id": 811,
       "name": "thwackey",
@@ -115,17 +128,6 @@
       "totalStats": 510,
       "grade": "SR",
       "pulledAt": "2026-12-30T22:31:09.103Z"
-    },
-    {
-      "id": 771,
-      "name": "pyukumuku",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/771.png",
-      "types": [
-        "water"
-      ],
-      "totalStats": 410,
-      "grade": "R",
-      "pulledAt": "2026-12-30T19:07:16.429Z"
     }
   ],
   "pokemon": {
@@ -4033,6 +4035,22 @@
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-15T19:04:06.756Z",
       "lastPulledAt": "2026-10-15T19:04:06.756Z"
+    },
+    "695": {
+      "id": 695,
+      "name": "heliolisk",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/695.png",
+      "types": [
+        "electric",
+        "normal"
+      ],
+      "totalStats": 481,
+      "grade": "R",
+      "pulledAt": "2027-01-02T08:35:19.521Z",
+      "count": 1,
+      "fusionLevel": 0,
+      "firstPulledAt": "2027-01-02T08:35:19.521Z",
+      "lastPulledAt": "2027-01-02T08:35:19.521Z"
     },
     "699": {
       "id": 699,
