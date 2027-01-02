@@ -1,19 +1,30 @@
 {
   "version": 1,
-  "totalPulls": 469,
-  "updatedAt": "2027-01-01T20:37:57.502Z",
+  "totalPulls": 470,
+  "updatedAt": "2027-01-02T01:42:30.843Z",
   "lastPull": {
-    "id": 11,
-    "name": "metapod",
-    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/11.png",
+    "id": 811,
+    "name": "thwackey",
+    "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/811.png",
     "types": [
-      "bug"
+      "grass"
     ],
-    "totalStats": 205,
-    "grade": "N",
-    "pulledAt": "2027-01-01T20:37:57.502Z"
+    "totalStats": 420,
+    "grade": "R",
+    "pulledAt": "2027-01-02T01:42:30.843Z"
   },
   "pulls": [
+    {
+      "id": 811,
+      "name": "thwackey",
+      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/811.png",
+      "types": [
+        "grass"
+      ],
+      "totalStats": 420,
+      "grade": "R",
+      "pulledAt": "2027-01-02T01:42:30.843Z"
+    },
     {
       "id": 11,
       "name": "metapod",
@@ -115,17 +126,6 @@
       "totalStats": 410,
       "grade": "R",
       "pulledAt": "2026-12-30T19:07:16.429Z"
-    },
-    {
-      "id": 20,
-      "name": "raticate",
-      "image": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/20.png",
-      "types": [
-        "normal"
-      ],
-      "totalStats": 413,
-      "grade": "R",
-      "pulledAt": "2026-12-30T08:43:40.369Z"
     }
   ],
   "pokemon": {
@@ -4684,10 +4684,10 @@
       "totalStats": 420,
       "grade": "R",
       "pulledAt": "2026-10-23T20:39:45.830Z",
-      "count": 2,
+      "count": 3,
       "fusionLevel": 0,
       "firstPulledAt": "2026-10-23T20:39:45.830Z",
-      "lastPulledAt": "2026-11-11T05:57:47.422Z"
+      "lastPulledAt": "2027-01-02T01:42:30.843Z"
     },
     "814": {
       "id": 814,
